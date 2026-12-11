@@ -36,6 +36,13 @@ import at.released.igdbclient.model.AgeRatingResult
 import at.released.igdbclient.model.AlternativeNameResult
 import at.released.igdbclient.model.ArtworkResult
 import at.released.igdbclient.model.ArtworkTypeResult
+import at.released.igdbclient.model.AwardCategoryIconResult
+import at.released.igdbclient.model.AwardCategoryResult
+import at.released.igdbclient.model.AwardCategoryTypeIconResult
+import at.released.igdbclient.model.AwardCategoryTypeResult
+import at.released.igdbclient.model.AwardCeremonyResult
+import at.released.igdbclient.model.AwardEntryResult
+import at.released.igdbclient.model.AwardSeriesResult
 import at.released.igdbclient.model.CharacterGenderResult
 import at.released.igdbclient.model.CharacterMugShotResult
 import at.released.igdbclient.model.CharacterResult
@@ -222,6 +229,51 @@ public suspend fun IgdbClient.getArtworks(builder: ApicalypseQueryBuilder.() -> 
  */
 public suspend fun IgdbClient.getArtworkTypes(builder: ApicalypseQueryBuilder.() -> Unit): ArtworkTypeResult =
     executeOrThrow(IgdbEndpoint.ARTWORK_TYPE, apicalypseQuery(builder))
+
+/**
+ * A category presented at an award ceremony
+ */
+public suspend fun IgdbClient.getAwardCategories(builder: ApicalypseQueryBuilder.() -> Unit): AwardCategoryResult =
+    executeOrThrow(IgdbEndpoint.AWARD_CATEGORY, apicalypseQuery(builder))
+
+/**
+ * A category-specific award icon
+ */
+public suspend fun IgdbClient.getAwardCategoryIcons(
+    builder: ApicalypseQueryBuilder.() -> Unit,
+): AwardCategoryIconResult = executeOrThrow(IgdbEndpoint.AWARD_CATEGORY_ICON, apicalypseQuery(builder))
+
+/**
+ * A reusable type of video game award category
+ */
+public suspend fun IgdbClient.getAwardCategoryTypes(
+    builder: ApicalypseQueryBuilder.() -> Unit,
+): AwardCategoryTypeResult = executeOrThrow(IgdbEndpoint.AWARD_CATEGORY_TYPE, apicalypseQuery(builder))
+
+/**
+ * The default icon for an award category type
+ */
+public suspend fun IgdbClient.getAwardCategoryTypeIcons(
+    builder: ApicalypseQueryBuilder.() -> Unit,
+): AwardCategoryTypeIconResult = executeOrThrow(IgdbEndpoint.AWARD_CATEGORY_TYPE_ICON, apicalypseQuery(builder))
+
+/**
+ * An award ceremony held as part of an event
+ */
+public suspend fun IgdbClient.getAwardCeremonies(builder: ApicalypseQueryBuilder.() -> Unit): AwardCeremonyResult =
+    executeOrThrow(IgdbEndpoint.AWARD_CEREMONY, apicalypseQuery(builder))
+
+/**
+ * A game nominated in an award category
+ */
+public suspend fun IgdbClient.getAwardEntries(builder: ApicalypseQueryBuilder.() -> Unit): AwardEntryResult =
+    executeOrThrow(IgdbEndpoint.AWARD_ENTRY, apicalypseQuery(builder))
+
+/**
+ * A recurring series of video game award ceremonies
+ */
+public suspend fun IgdbClient.getAwardSeries(builder: ApicalypseQueryBuilder.() -> Unit): AwardSeriesResult =
+    executeOrThrow(IgdbEndpoint.AWARD_SERIES, apicalypseQuery(builder))
 
 /**
  * Video game characters

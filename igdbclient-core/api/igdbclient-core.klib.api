@@ -217,6 +217,28 @@ final enum class at.released.igdbclient.model/AgeRatingRatingEnum : com.squareup
     }
 }
 
+final enum class at.released.igdbclient.model/AwardCategoryVotingTypeEnum : com.squareup.wire/WireEnum, kotlin/Enum<at.released.igdbclient.model/AwardCategoryVotingTypeEnum> { // at.released.igdbclient.model/AwardCategoryVotingTypeEnum|null[0]
+    enum entry AWARDCATEGORY_VOTING_TYPE_NULL // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.AWARDCATEGORY_VOTING_TYPE_NULL|null[0]
+    enum entry JURY // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.JURY|null[0]
+    enum entry JURY_AND_PUBLIC // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.JURY_AND_PUBLIC|null[0]
+    enum entry PUBLIC // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.PUBLIC|null[0]
+
+    final val entries // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.model/AwardCategoryVotingTypeEnum> // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val value // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.value|{}value[0]
+        final fun <get-value>(): kotlin/Int // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.value.<get-value>|<get-value>(){}[0]
+
+    final fun valueOf(kotlin/String): at.released.igdbclient.model/AwardCategoryVotingTypeEnum // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.model/AwardCategoryVotingTypeEnum> // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.values|values#static(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryVotingTypeEnum> // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+
+        final fun fromValue(kotlin/Int): at.released.igdbclient.model/AwardCategoryVotingTypeEnum? // at.released.igdbclient.model/AwardCategoryVotingTypeEnum.Companion.fromValue|fromValue(kotlin.Int){}[0]
+    }
+}
+
 final enum class at.released.igdbclient.model/CharacterSpeciesEnum : com.squareup.wire/WireEnum, kotlin/Enum<at.released.igdbclient.model/CharacterSpeciesEnum> { // at.released.igdbclient.model/CharacterSpeciesEnum|null[0]
     enum entry ALIEN // at.released.igdbclient.model/CharacterSpeciesEnum.ALIEN|null[0]
     enum entry ANDROID // at.released.igdbclient.model/CharacterSpeciesEnum.ANDROID|null[0]
@@ -784,6 +806,153 @@ final enum class at.released.igdbclient.scheme.field/ArtworkTypeField : at.relea
     final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/ArtworkTypeField> // at.released.igdbclient.scheme.field/ArtworkTypeField.values|values#static(){}[0]
 }
 
+final enum class at.released.igdbclient.scheme.field/AwardCategoryField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardCategory>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardCategoryField> { // at.released.igdbclient.scheme.field/AwardCategoryField|null[0]
+    enum entry AWARD_CATEGORY_ICON // at.released.igdbclient.scheme.field/AwardCategoryField.AWARD_CATEGORY_ICON|null[0]
+    enum entry AWARD_CATEGORY_TYPE // at.released.igdbclient.scheme.field/AwardCategoryField.AWARD_CATEGORY_TYPE|null[0]
+    enum entry AWARD_CEREMONY // at.released.igdbclient.scheme.field/AwardCategoryField.AWARD_CEREMONY|null[0]
+    enum entry AWARD_ENTRIES // at.released.igdbclient.scheme.field/AwardCategoryField.AWARD_ENTRIES|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardCategoryField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardCategoryField.CREATED_AT|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardCategoryField.ID|null[0]
+    enum entry NAME // at.released.igdbclient.scheme.field/AwardCategoryField.NAME|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardCategoryField.UPDATED_AT|null[0]
+    enum entry VOTING_TYPE // at.released.igdbclient.scheme.field/AwardCategoryField.VOTING_TYPE|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardCategoryField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardCategoryField> // at.released.igdbclient.scheme.field/AwardCategoryField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardCategoryField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardCategoryField // at.released.igdbclient.scheme.field/AwardCategoryField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardCategoryField> // at.released.igdbclient.scheme.field/AwardCategoryField.values|values#static(){}[0]
+}
+
+final enum class at.released.igdbclient.scheme.field/AwardCategoryIconField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardCategoryIcon>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardCategoryIconField> { // at.released.igdbclient.scheme.field/AwardCategoryIconField|null[0]
+    enum entry ALPHA_CHANNEL // at.released.igdbclient.scheme.field/AwardCategoryIconField.ALPHA_CHANNEL|null[0]
+    enum entry ANIMATED // at.released.igdbclient.scheme.field/AwardCategoryIconField.ANIMATED|null[0]
+    enum entry AWARD_CATEGORY // at.released.igdbclient.scheme.field/AwardCategoryIconField.AWARD_CATEGORY|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardCategoryIconField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardCategoryIconField.CREATED_AT|null[0]
+    enum entry HEIGHT // at.released.igdbclient.scheme.field/AwardCategoryIconField.HEIGHT|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardCategoryIconField.ID|null[0]
+    enum entry IMAGE_ID // at.released.igdbclient.scheme.field/AwardCategoryIconField.IMAGE_ID|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardCategoryIconField.UPDATED_AT|null[0]
+    enum entry URL // at.released.igdbclient.scheme.field/AwardCategoryIconField.URL|null[0]
+    enum entry WIDTH // at.released.igdbclient.scheme.field/AwardCategoryIconField.WIDTH|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardCategoryIconField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardCategoryIconField> // at.released.igdbclient.scheme.field/AwardCategoryIconField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardCategoryIconField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryIconField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryIconField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardCategoryIconField // at.released.igdbclient.scheme.field/AwardCategoryIconField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardCategoryIconField> // at.released.igdbclient.scheme.field/AwardCategoryIconField.values|values#static(){}[0]
+}
+
+final enum class at.released.igdbclient.scheme.field/AwardCategoryTypeField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardCategoryType>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardCategoryTypeField> { // at.released.igdbclient.scheme.field/AwardCategoryTypeField|null[0]
+    enum entry AWARD_CATEGORIES // at.released.igdbclient.scheme.field/AwardCategoryTypeField.AWARD_CATEGORIES|null[0]
+    enum entry AWARD_CATEGORY_TYPE_ICON // at.released.igdbclient.scheme.field/AwardCategoryTypeField.AWARD_CATEGORY_TYPE_ICON|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardCategoryTypeField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardCategoryTypeField.CREATED_AT|null[0]
+    enum entry DESCRIPTION // at.released.igdbclient.scheme.field/AwardCategoryTypeField.DESCRIPTION|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardCategoryTypeField.ID|null[0]
+    enum entry NAME // at.released.igdbclient.scheme.field/AwardCategoryTypeField.NAME|null[0]
+    enum entry SLUG // at.released.igdbclient.scheme.field/AwardCategoryTypeField.SLUG|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardCategoryTypeField.UPDATED_AT|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardCategoryTypeField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardCategoryTypeField> // at.released.igdbclient.scheme.field/AwardCategoryTypeField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardCategoryTypeField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryTypeField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryTypeField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardCategoryTypeField // at.released.igdbclient.scheme.field/AwardCategoryTypeField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardCategoryTypeField> // at.released.igdbclient.scheme.field/AwardCategoryTypeField.values|values#static(){}[0]
+}
+
+final enum class at.released.igdbclient.scheme.field/AwardCategoryTypeIconField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardCategoryTypeIcon>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardCategoryTypeIconField> { // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField|null[0]
+    enum entry ALPHA_CHANNEL // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.ALPHA_CHANNEL|null[0]
+    enum entry ANIMATED // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.ANIMATED|null[0]
+    enum entry AWARD_CATEGORY_TYPE // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.AWARD_CATEGORY_TYPE|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.CREATED_AT|null[0]
+    enum entry HEIGHT // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.HEIGHT|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.ID|null[0]
+    enum entry IMAGE_ID // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.IMAGE_ID|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.UPDATED_AT|null[0]
+    enum entry URL // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.URL|null[0]
+    enum entry WIDTH // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.WIDTH|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardCategoryTypeIconField> // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardCategoryTypeIconField // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardCategoryTypeIconField> // at.released.igdbclient.scheme.field/AwardCategoryTypeIconField.values|values#static(){}[0]
+}
+
+final enum class at.released.igdbclient.scheme.field/AwardCeremonyField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardCeremony>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardCeremonyField> { // at.released.igdbclient.scheme.field/AwardCeremonyField|null[0]
+    enum entry AWARD_CATEGORIES // at.released.igdbclient.scheme.field/AwardCeremonyField.AWARD_CATEGORIES|null[0]
+    enum entry AWARD_SERIES // at.released.igdbclient.scheme.field/AwardCeremonyField.AWARD_SERIES|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardCeremonyField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardCeremonyField.CREATED_AT|null[0]
+    enum entry EVENT // at.released.igdbclient.scheme.field/AwardCeremonyField.EVENT|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardCeremonyField.ID|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardCeremonyField.UPDATED_AT|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardCeremonyField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardCeremonyField> // at.released.igdbclient.scheme.field/AwardCeremonyField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardCeremonyField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardCeremonyField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardCeremonyField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardCeremonyField // at.released.igdbclient.scheme.field/AwardCeremonyField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardCeremonyField> // at.released.igdbclient.scheme.field/AwardCeremonyField.values|values#static(){}[0]
+}
+
+final enum class at.released.igdbclient.scheme.field/AwardEntryField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardEntry>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardEntryField> { // at.released.igdbclient.scheme.field/AwardEntryField|null[0]
+    enum entry AWARD_CATEGORY // at.released.igdbclient.scheme.field/AwardEntryField.AWARD_CATEGORY|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardEntryField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardEntryField.CREATED_AT|null[0]
+    enum entry GAME // at.released.igdbclient.scheme.field/AwardEntryField.GAME|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardEntryField.ID|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardEntryField.UPDATED_AT|null[0]
+    enum entry WINNER // at.released.igdbclient.scheme.field/AwardEntryField.WINNER|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardEntryField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardEntryField> // at.released.igdbclient.scheme.field/AwardEntryField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardEntryField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardEntryField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardEntryField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardEntryField // at.released.igdbclient.scheme.field/AwardEntryField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardEntryField> // at.released.igdbclient.scheme.field/AwardEntryField.values|values#static(){}[0]
+}
+
+final enum class at.released.igdbclient.scheme.field/AwardSeriesField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/AwardSeries>, kotlin/Enum<at.released.igdbclient.scheme.field/AwardSeriesField> { // at.released.igdbclient.scheme.field/AwardSeriesField|null[0]
+    enum entry AWARD_CEREMONIES // at.released.igdbclient.scheme.field/AwardSeriesField.AWARD_CEREMONIES|null[0]
+    enum entry CHECKSUM // at.released.igdbclient.scheme.field/AwardSeriesField.CHECKSUM|null[0]
+    enum entry CREATED_AT // at.released.igdbclient.scheme.field/AwardSeriesField.CREATED_AT|null[0]
+    enum entry DESCRIPTION // at.released.igdbclient.scheme.field/AwardSeriesField.DESCRIPTION|null[0]
+    enum entry ID // at.released.igdbclient.scheme.field/AwardSeriesField.ID|null[0]
+    enum entry NAME // at.released.igdbclient.scheme.field/AwardSeriesField.NAME|null[0]
+    enum entry SLUG // at.released.igdbclient.scheme.field/AwardSeriesField.SLUG|null[0]
+    enum entry UPDATED_AT // at.released.igdbclient.scheme.field/AwardSeriesField.UPDATED_AT|null[0]
+
+    final val entries // at.released.igdbclient.scheme.field/AwardSeriesField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<at.released.igdbclient.scheme.field/AwardSeriesField> // at.released.igdbclient.scheme.field/AwardSeriesField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val igdbName // at.released.igdbclient.scheme.field/AwardSeriesField.igdbName|{}igdbName[0]
+        final fun <get-igdbName>(): kotlin/String // at.released.igdbclient.scheme.field/AwardSeriesField.igdbName.<get-igdbName>|<get-igdbName>(){}[0]
+
+    final fun toString(): kotlin/String // at.released.igdbclient.scheme.field/AwardSeriesField.toString|toString(){}[0]
+    final fun valueOf(kotlin/String): at.released.igdbclient.scheme.field/AwardSeriesField // at.released.igdbclient.scheme.field/AwardSeriesField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<at.released.igdbclient.scheme.field/AwardSeriesField> // at.released.igdbclient.scheme.field/AwardSeriesField.values|values#static(){}[0]
+}
+
 final enum class at.released.igdbclient.scheme.field/CharacterField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/Character>, kotlin/Enum<at.released.igdbclient.scheme.field/CharacterField> { // at.released.igdbclient.scheme.field/CharacterField|null[0]
     enum entry AKAS // at.released.igdbclient.scheme.field/CharacterField.AKAS|null[0]
     enum entry CHARACTER_GENDER // at.released.igdbclient.scheme.field/CharacterField.CHARACTER_GENDER|null[0]
@@ -1223,6 +1392,7 @@ final enum class at.released.igdbclient.scheme.field/EntityTypeField : at.releas
 }
 
 final enum class at.released.igdbclient.scheme.field/EventField : at.released.igdbclient.scheme.field/IgdbField<at.released.igdbclient.model/Event>, kotlin/Enum<at.released.igdbclient.scheme.field/EventField> { // at.released.igdbclient.scheme.field/EventField|null[0]
+    enum entry AWARD_CEREMONY // at.released.igdbclient.scheme.field/EventField.AWARD_CEREMONY|null[0]
     enum entry CHECKSUM // at.released.igdbclient.scheme.field/EventField.CHECKSUM|null[0]
     enum entry CREATED_AT // at.released.igdbclient.scheme.field/EventField.CREATED_AT|null[0]
     enum entry DESCRIPTION // at.released.igdbclient.scheme.field/EventField.DESCRIPTION|null[0]
@@ -1442,6 +1612,7 @@ final enum class at.released.igdbclient.scheme.field/GameField : at.released.igd
     enum entry AGGREGATED_RATING_COUNT // at.released.igdbclient.scheme.field/GameField.AGGREGATED_RATING_COUNT|null[0]
     enum entry ALTERNATIVE_NAMES // at.released.igdbclient.scheme.field/GameField.ALTERNATIVE_NAMES|null[0]
     enum entry ARTWORKS // at.released.igdbclient.scheme.field/GameField.ARTWORKS|null[0]
+    enum entry AWARD_ENTRIES // at.released.igdbclient.scheme.field/GameField.AWARD_ENTRIES|null[0]
     enum entry BUNDLES // at.released.igdbclient.scheme.field/GameField.BUNDLES|null[0]
     enum entry CATEGORY // at.released.igdbclient.scheme.field/GameField.CATEGORY|null[0]
     enum entry CHECKSUM // at.released.igdbclient.scheme.field/GameField.CHECKSUM|null[0]
@@ -2764,6 +2935,153 @@ final class at.released.igdbclient.dsl.field/ArtworkTypeFieldDsl : at.released.i
         final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/ArtworkType> // at.released.igdbclient.dsl.field/ArtworkTypeFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
 }
 
+final class at.released.igdbclient.dsl.field/AwardCategoryFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardCategoryField, at.released.igdbclient.model/AwardCategory> { // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl|null[0]
+    final val award_category_icon // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_category_icon|{}award_category_icon[0]
+        final fun <get-award_category_icon>(): at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_category_icon.<get-award_category_icon>|<get-award_category_icon>(){}[0]
+    final val award_category_type // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_category_type|{}award_category_type[0]
+        final fun <get-award_category_type>(): at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_category_type.<get-award_category_type>|<get-award_category_type>(){}[0]
+    final val award_ceremony // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_ceremony|{}award_ceremony[0]
+        final fun <get-award_ceremony>(): at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_ceremony.<get-award_ceremony>|<get-award_ceremony>(){}[0]
+    final val award_entries // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_entries|{}award_entries[0]
+        final fun <get-award_entries>(): at.released.igdbclient.dsl.field/AwardEntryFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.award_entries.<get-award_entries>|<get-award_entries>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val name // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.name|{}name[0]
+        final fun <get-name>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.name.<get-name>|<get-name>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val voting_type // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.voting_type|{}voting_type[0]
+        final fun <get-voting_type>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.dsl.field/AwardCategoryFieldDsl.voting_type.<get-voting_type>|<get-voting_type>(){}[0]
+}
+
+final class at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardCategoryIconField, at.released.igdbclient.model/AwardCategoryIcon> { // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl|null[0]
+    final val alpha_channel // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.alpha_channel|{}alpha_channel[0]
+        final fun <get-alpha_channel>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.alpha_channel.<get-alpha_channel>|<get-alpha_channel>(){}[0]
+    final val animated // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.animated|{}animated[0]
+        final fun <get-animated>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.animated.<get-animated>|<get-animated>(){}[0]
+    final val award_category // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.award_category|{}award_category[0]
+        final fun <get-award_category>(): at.released.igdbclient.dsl.field/AwardCategoryFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.award_category.<get-award_category>|<get-award_category>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val height // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.height|{}height[0]
+        final fun <get-height>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.height.<get-height>|<get-height>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val image_id // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.image_id|{}image_id[0]
+        final fun <get-image_id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.image_id.<get-image_id>|<get-image_id>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val url // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.url|{}url[0]
+        final fun <get-url>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.url.<get-url>|<get-url>(){}[0]
+    final val width // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.width|{}width[0]
+        final fun <get-width>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl.width.<get-width>|<get-width>(){}[0]
+}
+
+final class at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardCategoryTypeField, at.released.igdbclient.model/AwardCategoryType> { // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl|null[0]
+    final val award_categories // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.award_categories|{}award_categories[0]
+        final fun <get-award_categories>(): at.released.igdbclient.dsl.field/AwardCategoryFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.award_categories.<get-award_categories>|<get-award_categories>(){}[0]
+    final val award_category_type_icon // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.award_category_type_icon|{}award_category_type_icon[0]
+        final fun <get-award_category_type_icon>(): at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.award_category_type_icon.<get-award_category_type_icon>|<get-award_category_type_icon>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val description // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.description|{}description[0]
+        final fun <get-description>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.description.<get-description>|<get-description>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val name // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.name|{}name[0]
+        final fun <get-name>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.name.<get-name>|<get-name>(){}[0]
+    final val slug // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.slug|{}slug[0]
+        final fun <get-slug>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.slug.<get-slug>|<get-slug>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+}
+
+final class at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardCategoryTypeIconField, at.released.igdbclient.model/AwardCategoryTypeIcon> { // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl|null[0]
+    final val alpha_channel // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.alpha_channel|{}alpha_channel[0]
+        final fun <get-alpha_channel>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.alpha_channel.<get-alpha_channel>|<get-alpha_channel>(){}[0]
+    final val animated // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.animated|{}animated[0]
+        final fun <get-animated>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.animated.<get-animated>|<get-animated>(){}[0]
+    final val award_category_type // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.award_category_type|{}award_category_type[0]
+        final fun <get-award_category_type>(): at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.award_category_type.<get-award_category_type>|<get-award_category_type>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val height // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.height|{}height[0]
+        final fun <get-height>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.height.<get-height>|<get-height>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val image_id // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.image_id|{}image_id[0]
+        final fun <get-image_id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.image_id.<get-image_id>|<get-image_id>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val url // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.url|{}url[0]
+        final fun <get-url>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.url.<get-url>|<get-url>(){}[0]
+    final val width // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.width|{}width[0]
+        final fun <get-width>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl.width.<get-width>|<get-width>(){}[0]
+}
+
+final class at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardCeremonyField, at.released.igdbclient.model/AwardCeremony> { // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl|null[0]
+    final val award_categories // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.award_categories|{}award_categories[0]
+        final fun <get-award_categories>(): at.released.igdbclient.dsl.field/AwardCategoryFieldDsl // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.award_categories.<get-award_categories>|<get-award_categories>(){}[0]
+    final val award_series // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.award_series|{}award_series[0]
+        final fun <get-award_series>(): at.released.igdbclient.dsl.field/AwardSeriesFieldDsl // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.award_series.<get-award_series>|<get-award_series>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val event // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.event|{}event[0]
+        final fun <get-event>(): at.released.igdbclient.dsl.field/EventFieldDsl // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.event.<get-event>|<get-event>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+}
+
+final class at.released.igdbclient.dsl.field/AwardEntryFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardEntryField, at.released.igdbclient.model/AwardEntry> { // at.released.igdbclient.dsl.field/AwardEntryFieldDsl|null[0]
+    final val award_category // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.award_category|{}award_category[0]
+        final fun <get-award_category>(): at.released.igdbclient.dsl.field/AwardCategoryFieldDsl // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.award_category.<get-award_category>|<get-award_category>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val game // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.game|{}game[0]
+        final fun <get-game>(): at.released.igdbclient.dsl.field/GameFieldDsl // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.game.<get-game>|<get-game>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val winner // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.winner|{}winner[0]
+        final fun <get-winner>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.dsl.field/AwardEntryFieldDsl.winner.<get-winner>|<get-winner>(){}[0]
+}
+
+final class at.released.igdbclient.dsl.field/AwardSeriesFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/AwardSeriesField, at.released.igdbclient.model/AwardSeries> { // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl|null[0]
+    final val award_ceremonies // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.award_ceremonies|{}award_ceremonies[0]
+        final fun <get-award_ceremonies>(): at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.award_ceremonies.<get-award_ceremonies>|<get-award_ceremonies>(){}[0]
+    final val checksum // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.checksum|{}checksum[0]
+        final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.created_at|{}created_at[0]
+        final fun <get-created_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val description // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.description|{}description[0]
+        final fun <get-description>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.description.<get-description>|<get-description>(){}[0]
+    final val id // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.id|{}id[0]
+        final fun <get-id>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.id.<get-id>|<get-id>(){}[0]
+    final val name // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.name|{}name[0]
+        final fun <get-name>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.name.<get-name>|<get-name>(){}[0]
+    final val slug // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.slug|{}slug[0]
+        final fun <get-slug>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.slug.<get-slug>|<get-slug>(){}[0]
+    final val updated_at // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.dsl.field/AwardSeriesFieldDsl.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+}
+
 final class at.released.igdbclient.dsl.field/CharacterFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/CharacterField, at.released.igdbclient.model/Character> { // at.released.igdbclient.dsl.field/CharacterFieldDsl|null[0]
     final val akas // at.released.igdbclient.dsl.field/CharacterFieldDsl.akas|{}akas[0]
         final fun <get-akas>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/Character> // at.released.igdbclient.dsl.field/CharacterFieldDsl.akas.<get-akas>|<get-akas>(){}[0]
@@ -3179,6 +3497,8 @@ final class at.released.igdbclient.dsl.field/EntityTypeFieldDsl : at.released.ig
 }
 
 final class at.released.igdbclient.dsl.field/EventFieldDsl : at.released.igdbclient.dsl.field/IgdbRequestFieldDsl<at.released.igdbclient.scheme.field/EventField, at.released.igdbclient.model/Event> { // at.released.igdbclient.dsl.field/EventFieldDsl|null[0]
+    final val award_ceremony // at.released.igdbclient.dsl.field/EventFieldDsl.award_ceremony|{}award_ceremony[0]
+        final fun <get-award_ceremony>(): at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl // at.released.igdbclient.dsl.field/EventFieldDsl.award_ceremony.<get-award_ceremony>|<get-award_ceremony>(){}[0]
     final val checksum // at.released.igdbclient.dsl.field/EventFieldDsl.checksum|{}checksum[0]
         final fun <get-checksum>(): at.released.igdbclient.dsl.field/IgdbRequestField<at.released.igdbclient.model/Event> // at.released.igdbclient.dsl.field/EventFieldDsl.checksum.<get-checksum>|<get-checksum>(){}[0]
     final val created_at // at.released.igdbclient.dsl.field/EventFieldDsl.created_at|{}created_at[0]
@@ -3407,6 +3727,8 @@ final class at.released.igdbclient.dsl.field/GameFieldDsl : at.released.igdbclie
         final fun <get-alternative_names>(): at.released.igdbclient.dsl.field/AlternativeNameFieldDsl // at.released.igdbclient.dsl.field/GameFieldDsl.alternative_names.<get-alternative_names>|<get-alternative_names>(){}[0]
     final val artworks // at.released.igdbclient.dsl.field/GameFieldDsl.artworks|{}artworks[0]
         final fun <get-artworks>(): at.released.igdbclient.dsl.field/ArtworkFieldDsl // at.released.igdbclient.dsl.field/GameFieldDsl.artworks.<get-artworks>|<get-artworks>(){}[0]
+    final val award_entries // at.released.igdbclient.dsl.field/GameFieldDsl.award_entries|{}award_entries[0]
+        final fun <get-award_entries>(): at.released.igdbclient.dsl.field/AwardEntryFieldDsl // at.released.igdbclient.dsl.field/GameFieldDsl.award_entries.<get-award_entries>|<get-award_entries>(){}[0]
     final val bundles // at.released.igdbclient.dsl.field/GameFieldDsl.bundles|{}bundles[0]
         final fun <get-bundles>(): at.released.igdbclient.dsl.field/GameFieldDsl // at.released.igdbclient.dsl.field/GameFieldDsl.bundles.<get-bundles>|<get-bundles>(){}[0]
     final val category // at.released.igdbclient.dsl.field/GameFieldDsl.category|{}category[0]
@@ -4949,6 +5271,370 @@ final class at.released.igdbclient.model/ArtworkTypeResult : com.squareup.wire/M
     }
 }
 
+final class at.released.igdbclient.model/AwardCategory : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategory, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategory|null[0]
+    constructor <init>(kotlin/Long = ..., at.released.igdbclient.model/AwardCeremony? = ..., at.released.igdbclient.model/AwardCategoryType? = ..., at.released.igdbclient.model/AwardCategoryIcon? = ..., kotlin/String = ..., at.released.igdbclient.model/AwardCategoryVotingTypeEnum = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardEntry> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategory.<init>|<init>(kotlin.Long;at.released.igdbclient.model.AwardCeremony?;at.released.igdbclient.model.AwardCategoryType?;at.released.igdbclient.model.AwardCategoryIcon?;kotlin.String;at.released.igdbclient.model.AwardCategoryVotingTypeEnum;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardEntry>;okio.ByteString){}[0]
+
+    final val award_category_icon // at.released.igdbclient.model/AwardCategory.award_category_icon|{}award_category_icon[0]
+        final fun <get-award_category_icon>(): at.released.igdbclient.model/AwardCategoryIcon? // at.released.igdbclient.model/AwardCategory.award_category_icon.<get-award_category_icon>|<get-award_category_icon>(){}[0]
+    final val award_category_type // at.released.igdbclient.model/AwardCategory.award_category_type|{}award_category_type[0]
+        final fun <get-award_category_type>(): at.released.igdbclient.model/AwardCategoryType? // at.released.igdbclient.model/AwardCategory.award_category_type.<get-award_category_type>|<get-award_category_type>(){}[0]
+    final val award_ceremony // at.released.igdbclient.model/AwardCategory.award_ceremony|{}award_ceremony[0]
+        final fun <get-award_ceremony>(): at.released.igdbclient.model/AwardCeremony? // at.released.igdbclient.model/AwardCategory.award_ceremony.<get-award_ceremony>|<get-award_ceremony>(){}[0]
+    final val award_entries // at.released.igdbclient.model/AwardCategory.award_entries|{}award_entries[0]
+        final fun <get-award_entries>(): kotlin.collections/List<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.model/AwardCategory.award_entries.<get-award_entries>|<get-award_entries>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardCategory.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardCategory.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardCategory.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategory.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val id // at.released.igdbclient.model/AwardCategory.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardCategory.id.<get-id>|<get-id>(){}[0]
+    final val name // at.released.igdbclient.model/AwardCategory.name|{}name[0]
+        final fun <get-name>(): kotlin/String // at.released.igdbclient.model/AwardCategory.name.<get-name>|<get-name>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardCategory.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategory.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val voting_type // at.released.igdbclient.model/AwardCategory.voting_type|{}voting_type[0]
+        final fun <get-voting_type>(): at.released.igdbclient.model/AwardCategoryVotingTypeEnum // at.released.igdbclient.model/AwardCategory.voting_type.<get-voting_type>|<get-voting_type>(){}[0]
+
+    final fun copy(kotlin/Long = ..., at.released.igdbclient.model/AwardCeremony? = ..., at.released.igdbclient.model/AwardCategoryType? = ..., at.released.igdbclient.model/AwardCategoryIcon? = ..., kotlin/String = ..., at.released.igdbclient.model/AwardCategoryVotingTypeEnum = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardEntry> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategory // at.released.igdbclient.model/AwardCategory.copy|copy(kotlin.Long;at.released.igdbclient.model.AwardCeremony?;at.released.igdbclient.model.AwardCategoryType?;at.released.igdbclient.model.AwardCategoryIcon?;kotlin.String;at.released.igdbclient.model.AwardCategoryVotingTypeEnum;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardEntry>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategory.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategory.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategory.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategory.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategory.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategory.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.model/AwardCategory.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryIcon : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryIcon, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryIcon|null[0]
+    constructor <init>(kotlin/Long = ..., at.released.igdbclient.model/AwardCategory? = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Int = ..., kotlin/String = ..., kotlin/String = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryIcon.<init>|<init>(kotlin.Long;at.released.igdbclient.model.AwardCategory?;kotlin.Boolean;kotlin.Boolean;kotlin.Int;kotlin.String;kotlin.String;kotlin.Int;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+
+    final val alpha_channel // at.released.igdbclient.model/AwardCategoryIcon.alpha_channel|{}alpha_channel[0]
+        final fun <get-alpha_channel>(): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryIcon.alpha_channel.<get-alpha_channel>|<get-alpha_channel>(){}[0]
+    final val animated // at.released.igdbclient.model/AwardCategoryIcon.animated|{}animated[0]
+        final fun <get-animated>(): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryIcon.animated.<get-animated>|<get-animated>(){}[0]
+    final val award_category // at.released.igdbclient.model/AwardCategoryIcon.award_category|{}award_category[0]
+        final fun <get-award_category>(): at.released.igdbclient.model/AwardCategory? // at.released.igdbclient.model/AwardCategoryIcon.award_category.<get-award_category>|<get-award_category>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardCategoryIcon.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardCategoryIcon.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardCategoryIcon.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategoryIcon.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val height // at.released.igdbclient.model/AwardCategoryIcon.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // at.released.igdbclient.model/AwardCategoryIcon.height.<get-height>|<get-height>(){}[0]
+    final val id // at.released.igdbclient.model/AwardCategoryIcon.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardCategoryIcon.id.<get-id>|<get-id>(){}[0]
+    final val image_id // at.released.igdbclient.model/AwardCategoryIcon.image_id|{}image_id[0]
+        final fun <get-image_id>(): kotlin/String // at.released.igdbclient.model/AwardCategoryIcon.image_id.<get-image_id>|<get-image_id>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardCategoryIcon.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategoryIcon.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val url // at.released.igdbclient.model/AwardCategoryIcon.url|{}url[0]
+        final fun <get-url>(): kotlin/String // at.released.igdbclient.model/AwardCategoryIcon.url.<get-url>|<get-url>(){}[0]
+    final val width // at.released.igdbclient.model/AwardCategoryIcon.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // at.released.igdbclient.model/AwardCategoryIcon.width.<get-width>|<get-width>(){}[0]
+
+    final fun copy(kotlin/Long = ..., at.released.igdbclient.model/AwardCategory? = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Int = ..., kotlin/String = ..., kotlin/String = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryIcon // at.released.igdbclient.model/AwardCategoryIcon.copy|copy(kotlin.Long;at.released.igdbclient.model.AwardCategory?;kotlin.Boolean;kotlin.Boolean;kotlin.Int;kotlin.String;kotlin.String;kotlin.Int;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryIcon.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryIcon.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryIcon.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryIcon.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryIcon.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryIcon.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.model/AwardCategoryIcon.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryIconResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryIconResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryIconResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardCategoryIcon> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryIconResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardCategoryIcon>;okio.ByteString){}[0]
+
+    final val awardcategoryicons // at.released.igdbclient.model/AwardCategoryIconResult.awardcategoryicons|{}awardcategoryicons[0]
+        final fun <get-awardcategoryicons>(): kotlin.collections/List<at.released.igdbclient.model/AwardCategoryIcon> // at.released.igdbclient.model/AwardCategoryIconResult.awardcategoryicons.<get-awardcategoryicons>|<get-awardcategoryicons>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardCategoryIcon> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryIconResult // at.released.igdbclient.model/AwardCategoryIconResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardCategoryIcon>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryIconResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryIconResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryIconResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryIconResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryIconResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryIconResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryIconResult> // at.released.igdbclient.model/AwardCategoryIconResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardCategory> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardCategory>;okio.ByteString){}[0]
+
+    final val awardcategories // at.released.igdbclient.model/AwardCategoryResult.awardcategories|{}awardcategories[0]
+        final fun <get-awardcategories>(): kotlin.collections/List<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.model/AwardCategoryResult.awardcategories.<get-awardcategories>|<get-awardcategories>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardCategory> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryResult // at.released.igdbclient.model/AwardCategoryResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardCategory>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryResult> // at.released.igdbclient.model/AwardCategoryResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryType : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryType, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryType|null[0]
+    constructor <init>(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/AwardCategoryTypeIcon? = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardCategory> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryType.<init>|<init>(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;at.released.igdbclient.model.AwardCategoryTypeIcon?;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardCategory>;okio.ByteString){}[0]
+
+    final val award_categories // at.released.igdbclient.model/AwardCategoryType.award_categories|{}award_categories[0]
+        final fun <get-award_categories>(): kotlin.collections/List<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.model/AwardCategoryType.award_categories.<get-award_categories>|<get-award_categories>(){}[0]
+    final val award_category_type_icon // at.released.igdbclient.model/AwardCategoryType.award_category_type_icon|{}award_category_type_icon[0]
+        final fun <get-award_category_type_icon>(): at.released.igdbclient.model/AwardCategoryTypeIcon? // at.released.igdbclient.model/AwardCategoryType.award_category_type_icon.<get-award_category_type_icon>|<get-award_category_type_icon>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardCategoryType.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardCategoryType.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardCategoryType.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategoryType.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val description // at.released.igdbclient.model/AwardCategoryType.description|{}description[0]
+        final fun <get-description>(): kotlin/String // at.released.igdbclient.model/AwardCategoryType.description.<get-description>|<get-description>(){}[0]
+    final val id // at.released.igdbclient.model/AwardCategoryType.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardCategoryType.id.<get-id>|<get-id>(){}[0]
+    final val name // at.released.igdbclient.model/AwardCategoryType.name|{}name[0]
+        final fun <get-name>(): kotlin/String // at.released.igdbclient.model/AwardCategoryType.name.<get-name>|<get-name>(){}[0]
+    final val slug // at.released.igdbclient.model/AwardCategoryType.slug|{}slug[0]
+        final fun <get-slug>(): kotlin/String // at.released.igdbclient.model/AwardCategoryType.slug.<get-slug>|<get-slug>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardCategoryType.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategoryType.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+
+    final fun copy(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/AwardCategoryTypeIcon? = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardCategory> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryType // at.released.igdbclient.model/AwardCategoryType.copy|copy(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;at.released.igdbclient.model.AwardCategoryTypeIcon?;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardCategory>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryType.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryType.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryType.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryType.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryType.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryType.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.model/AwardCategoryType.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryTypeIcon : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryTypeIcon, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryTypeIcon|null[0]
+    constructor <init>(kotlin/Long = ..., at.released.igdbclient.model/AwardCategoryType? = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Int = ..., kotlin/String = ..., kotlin/String = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryTypeIcon.<init>|<init>(kotlin.Long;at.released.igdbclient.model.AwardCategoryType?;kotlin.Boolean;kotlin.Boolean;kotlin.Int;kotlin.String;kotlin.String;kotlin.Int;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+
+    final val alpha_channel // at.released.igdbclient.model/AwardCategoryTypeIcon.alpha_channel|{}alpha_channel[0]
+        final fun <get-alpha_channel>(): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryTypeIcon.alpha_channel.<get-alpha_channel>|<get-alpha_channel>(){}[0]
+    final val animated // at.released.igdbclient.model/AwardCategoryTypeIcon.animated|{}animated[0]
+        final fun <get-animated>(): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryTypeIcon.animated.<get-animated>|<get-animated>(){}[0]
+    final val award_category_type // at.released.igdbclient.model/AwardCategoryTypeIcon.award_category_type|{}award_category_type[0]
+        final fun <get-award_category_type>(): at.released.igdbclient.model/AwardCategoryType? // at.released.igdbclient.model/AwardCategoryTypeIcon.award_category_type.<get-award_category_type>|<get-award_category_type>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardCategoryTypeIcon.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardCategoryTypeIcon.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardCategoryTypeIcon.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategoryTypeIcon.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val height // at.released.igdbclient.model/AwardCategoryTypeIcon.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // at.released.igdbclient.model/AwardCategoryTypeIcon.height.<get-height>|<get-height>(){}[0]
+    final val id // at.released.igdbclient.model/AwardCategoryTypeIcon.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardCategoryTypeIcon.id.<get-id>|<get-id>(){}[0]
+    final val image_id // at.released.igdbclient.model/AwardCategoryTypeIcon.image_id|{}image_id[0]
+        final fun <get-image_id>(): kotlin/String // at.released.igdbclient.model/AwardCategoryTypeIcon.image_id.<get-image_id>|<get-image_id>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardCategoryTypeIcon.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCategoryTypeIcon.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val url // at.released.igdbclient.model/AwardCategoryTypeIcon.url|{}url[0]
+        final fun <get-url>(): kotlin/String // at.released.igdbclient.model/AwardCategoryTypeIcon.url.<get-url>|<get-url>(){}[0]
+    final val width // at.released.igdbclient.model/AwardCategoryTypeIcon.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // at.released.igdbclient.model/AwardCategoryTypeIcon.width.<get-width>|<get-width>(){}[0]
+
+    final fun copy(kotlin/Long = ..., at.released.igdbclient.model/AwardCategoryType? = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Int = ..., kotlin/String = ..., kotlin/String = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryTypeIcon // at.released.igdbclient.model/AwardCategoryTypeIcon.copy|copy(kotlin.Long;at.released.igdbclient.model.AwardCategoryType?;kotlin.Boolean;kotlin.Boolean;kotlin.Int;kotlin.String;kotlin.String;kotlin.Int;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryTypeIcon.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryTypeIcon.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryTypeIcon.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryTypeIcon.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryTypeIcon.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryTypeIcon.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.model/AwardCategoryTypeIcon.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryTypeIconResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryTypeIconResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryTypeIconResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardCategoryTypeIcon> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryTypeIconResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardCategoryTypeIcon>;okio.ByteString){}[0]
+
+    final val awardcategorytypeicons // at.released.igdbclient.model/AwardCategoryTypeIconResult.awardcategorytypeicons|{}awardcategorytypeicons[0]
+        final fun <get-awardcategorytypeicons>(): kotlin.collections/List<at.released.igdbclient.model/AwardCategoryTypeIcon> // at.released.igdbclient.model/AwardCategoryTypeIconResult.awardcategorytypeicons.<get-awardcategorytypeicons>|<get-awardcategorytypeicons>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardCategoryTypeIcon> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryTypeIconResult // at.released.igdbclient.model/AwardCategoryTypeIconResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardCategoryTypeIcon>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryTypeIconResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryTypeIconResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryTypeIconResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryTypeIconResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryTypeIconResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryTypeIconResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryTypeIconResult> // at.released.igdbclient.model/AwardCategoryTypeIconResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCategoryTypeResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardCategoryTypeResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardCategoryTypeResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardCategoryType> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCategoryTypeResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardCategoryType>;okio.ByteString){}[0]
+
+    final val awardcategorytypes // at.released.igdbclient.model/AwardCategoryTypeResult.awardcategorytypes|{}awardcategorytypes[0]
+        final fun <get-awardcategorytypes>(): kotlin.collections/List<at.released.igdbclient.model/AwardCategoryType> // at.released.igdbclient.model/AwardCategoryTypeResult.awardcategorytypes.<get-awardcategorytypes>|<get-awardcategorytypes>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardCategoryType> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCategoryTypeResult // at.released.igdbclient.model/AwardCategoryTypeResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardCategoryType>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCategoryTypeResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCategoryTypeResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCategoryTypeResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCategoryTypeResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCategoryTypeResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCategoryTypeResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCategoryTypeResult> // at.released.igdbclient.model/AwardCategoryTypeResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCeremony : com.squareup.wire/Message<at.released.igdbclient.model/AwardCeremony, kotlin/Nothing> { // at.released.igdbclient.model/AwardCeremony|null[0]
+    constructor <init>(kotlin/Long = ..., at.released.igdbclient.model/Event? = ..., at.released.igdbclient.model/AwardSeries? = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardCategory> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCeremony.<init>|<init>(kotlin.Long;at.released.igdbclient.model.Event?;at.released.igdbclient.model.AwardSeries?;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardCategory>;okio.ByteString){}[0]
+
+    final val award_categories // at.released.igdbclient.model/AwardCeremony.award_categories|{}award_categories[0]
+        final fun <get-award_categories>(): kotlin.collections/List<at.released.igdbclient.model/AwardCategory> // at.released.igdbclient.model/AwardCeremony.award_categories.<get-award_categories>|<get-award_categories>(){}[0]
+    final val award_series // at.released.igdbclient.model/AwardCeremony.award_series|{}award_series[0]
+        final fun <get-award_series>(): at.released.igdbclient.model/AwardSeries? // at.released.igdbclient.model/AwardCeremony.award_series.<get-award_series>|<get-award_series>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardCeremony.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardCeremony.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardCeremony.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCeremony.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val event // at.released.igdbclient.model/AwardCeremony.event|{}event[0]
+        final fun <get-event>(): at.released.igdbclient.model/Event? // at.released.igdbclient.model/AwardCeremony.event.<get-event>|<get-event>(){}[0]
+    final val id // at.released.igdbclient.model/AwardCeremony.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardCeremony.id.<get-id>|<get-id>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardCeremony.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardCeremony.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+
+    final fun copy(kotlin/Long = ..., at.released.igdbclient.model/Event? = ..., at.released.igdbclient.model/AwardSeries? = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardCategory> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCeremony // at.released.igdbclient.model/AwardCeremony.copy|copy(kotlin.Long;at.released.igdbclient.model.Event?;at.released.igdbclient.model.AwardSeries?;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardCategory>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCeremony.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCeremony.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCeremony.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCeremony.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCeremony.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCeremony.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.model/AwardCeremony.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardCeremonyResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardCeremonyResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardCeremonyResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardCeremony> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardCeremonyResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardCeremony>;okio.ByteString){}[0]
+
+    final val awardceremonies // at.released.igdbclient.model/AwardCeremonyResult.awardceremonies|{}awardceremonies[0]
+        final fun <get-awardceremonies>(): kotlin.collections/List<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.model/AwardCeremonyResult.awardceremonies.<get-awardceremonies>|<get-awardceremonies>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardCeremony> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardCeremonyResult // at.released.igdbclient.model/AwardCeremonyResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardCeremony>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardCeremonyResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardCeremonyResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardCeremonyResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardCeremonyResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardCeremonyResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardCeremonyResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardCeremonyResult> // at.released.igdbclient.model/AwardCeremonyResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardEntry : com.squareup.wire/Message<at.released.igdbclient.model/AwardEntry, kotlin/Nothing> { // at.released.igdbclient.model/AwardEntry|null[0]
+    constructor <init>(kotlin/Long = ..., at.released.igdbclient.model/AwardCategory? = ..., at.released.igdbclient.model/Game? = ..., kotlin/Boolean = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardEntry.<init>|<init>(kotlin.Long;at.released.igdbclient.model.AwardCategory?;at.released.igdbclient.model.Game?;kotlin.Boolean;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+
+    final val award_category // at.released.igdbclient.model/AwardEntry.award_category|{}award_category[0]
+        final fun <get-award_category>(): at.released.igdbclient.model/AwardCategory? // at.released.igdbclient.model/AwardEntry.award_category.<get-award_category>|<get-award_category>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardEntry.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardEntry.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardEntry.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardEntry.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val game // at.released.igdbclient.model/AwardEntry.game|{}game[0]
+        final fun <get-game>(): at.released.igdbclient.model/Game? // at.released.igdbclient.model/AwardEntry.game.<get-game>|<get-game>(){}[0]
+    final val id // at.released.igdbclient.model/AwardEntry.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardEntry.id.<get-id>|<get-id>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardEntry.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardEntry.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+    final val winner // at.released.igdbclient.model/AwardEntry.winner|{}winner[0]
+        final fun <get-winner>(): kotlin/Boolean // at.released.igdbclient.model/AwardEntry.winner.<get-winner>|<get-winner>(){}[0]
+
+    final fun copy(kotlin/Long = ..., at.released.igdbclient.model/AwardCategory? = ..., at.released.igdbclient.model/Game? = ..., kotlin/Boolean = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardEntry // at.released.igdbclient.model/AwardEntry.copy|copy(kotlin.Long;at.released.igdbclient.model.AwardCategory?;at.released.igdbclient.model.Game?;kotlin.Boolean;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardEntry.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardEntry.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardEntry.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardEntry.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardEntry.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardEntry.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.model/AwardEntry.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardEntryResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardEntryResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardEntryResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardEntry> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardEntryResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardEntry>;okio.ByteString){}[0]
+
+    final val awardentries // at.released.igdbclient.model/AwardEntryResult.awardentries|{}awardentries[0]
+        final fun <get-awardentries>(): kotlin.collections/List<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.model/AwardEntryResult.awardentries.<get-awardentries>|<get-awardentries>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardEntry> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardEntryResult // at.released.igdbclient.model/AwardEntryResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardEntry>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardEntryResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardEntryResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardEntryResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardEntryResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardEntryResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardEntryResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardEntryResult> // at.released.igdbclient.model/AwardEntryResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardSeries : com.squareup.wire/Message<at.released.igdbclient.model/AwardSeries, kotlin/Nothing> { // at.released.igdbclient.model/AwardSeries|null[0]
+    constructor <init>(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardCeremony> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardSeries.<init>|<init>(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardCeremony>;okio.ByteString){}[0]
+
+    final val award_ceremonies // at.released.igdbclient.model/AwardSeries.award_ceremonies|{}award_ceremonies[0]
+        final fun <get-award_ceremonies>(): kotlin.collections/List<at.released.igdbclient.model/AwardCeremony> // at.released.igdbclient.model/AwardSeries.award_ceremonies.<get-award_ceremonies>|<get-award_ceremonies>(){}[0]
+    final val checksum // at.released.igdbclient.model/AwardSeries.checksum|{}checksum[0]
+        final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/AwardSeries.checksum.<get-checksum>|<get-checksum>(){}[0]
+    final val created_at // at.released.igdbclient.model/AwardSeries.created_at|{}created_at[0]
+        final fun <get-created_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardSeries.created_at.<get-created_at>|<get-created_at>(){}[0]
+    final val description // at.released.igdbclient.model/AwardSeries.description|{}description[0]
+        final fun <get-description>(): kotlin/String // at.released.igdbclient.model/AwardSeries.description.<get-description>|<get-description>(){}[0]
+    final val id // at.released.igdbclient.model/AwardSeries.id|{}id[0]
+        final fun <get-id>(): kotlin/Long // at.released.igdbclient.model/AwardSeries.id.<get-id>|<get-id>(){}[0]
+    final val name // at.released.igdbclient.model/AwardSeries.name|{}name[0]
+        final fun <get-name>(): kotlin/String // at.released.igdbclient.model/AwardSeries.name.<get-name>|<get-name>(){}[0]
+    final val slug // at.released.igdbclient.model/AwardSeries.slug|{}slug[0]
+        final fun <get-slug>(): kotlin/String // at.released.igdbclient.model/AwardSeries.slug.<get-slug>|<get-slug>(){}[0]
+    final val updated_at // at.released.igdbclient.model/AwardSeries.updated_at|{}updated_at[0]
+        final fun <get-updated_at>(): com.squareup.wire/Instant? // at.released.igdbclient.model/AwardSeries.updated_at.<get-updated_at>|<get-updated_at>(){}[0]
+
+    final fun copy(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/AwardCeremony> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardSeries // at.released.igdbclient.model/AwardSeries.copy|copy(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.AwardCeremony>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardSeries.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardSeries.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardSeries.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardSeries.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardSeries.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardSeries.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.model/AwardSeries.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
+final class at.released.igdbclient.model/AwardSeriesResult : com.squareup.wire/Message<at.released.igdbclient.model/AwardSeriesResult, kotlin/Nothing> { // at.released.igdbclient.model/AwardSeriesResult|null[0]
+    constructor <init>(kotlin.collections/List<at.released.igdbclient.model/AwardSeries> = ..., okio/ByteString = ...) // at.released.igdbclient.model/AwardSeriesResult.<init>|<init>(kotlin.collections.List<at.released.igdbclient.model.AwardSeries>;okio.ByteString){}[0]
+
+    final val awardseries // at.released.igdbclient.model/AwardSeriesResult.awardseries|{}awardseries[0]
+        final fun <get-awardseries>(): kotlin.collections/List<at.released.igdbclient.model/AwardSeries> // at.released.igdbclient.model/AwardSeriesResult.awardseries.<get-awardseries>|<get-awardseries>(){}[0]
+
+    final fun copy(kotlin.collections/List<at.released.igdbclient.model/AwardSeries> = ..., okio/ByteString = ...): at.released.igdbclient.model/AwardSeriesResult // at.released.igdbclient.model/AwardSeriesResult.copy|copy(kotlin.collections.List<at.released.igdbclient.model.AwardSeries>;okio.ByteString){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/AwardSeriesResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // at.released.igdbclient.model/AwardSeriesResult.hashCode|hashCode(){}[0]
+    final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/AwardSeriesResult.newBuilder|newBuilder(){}[0]
+    final fun toString(): kotlin/String // at.released.igdbclient.model/AwardSeriesResult.toString|toString(){}[0]
+
+    final object Companion { // at.released.igdbclient.model/AwardSeriesResult.Companion|null[0]
+        final val ADAPTER // at.released.igdbclient.model/AwardSeriesResult.Companion.ADAPTER|{}ADAPTER[0]
+            final fun <get-ADAPTER>(): com.squareup.wire/ProtoAdapter<at.released.igdbclient.model/AwardSeriesResult> // at.released.igdbclient.model/AwardSeriesResult.Companion.ADAPTER.<get-ADAPTER>|<get-ADAPTER>(){}[0]
+    }
+}
+
 final class at.released.igdbclient.model/Character : com.squareup.wire/Message<at.released.igdbclient.model/Character, kotlin/Nothing> { // at.released.igdbclient.model/Character|null[0]
     constructor <init>(kotlin/Long = ..., kotlin.collections/List<kotlin/String> = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GenderGenderEnum = ..., at.released.igdbclient.model/CharacterMugShot? = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/CharacterSpeciesEnum = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/CharacterGender? = ..., at.released.igdbclient.model/CharacterSpecie? = ..., okio/ByteString = ...) // at.released.igdbclient.model/Character.<init>|<init>(kotlin.Long;kotlin.collections.List<kotlin.String>;kotlin.String;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GenderGenderEnum;at.released.igdbclient.model.CharacterMugShot?;kotlin.String;kotlin.String;at.released.igdbclient.model.CharacterSpeciesEnum;com.squareup.wire.Instant?;kotlin.String;kotlin.String;at.released.igdbclient.model.CharacterGender?;at.released.igdbclient.model.CharacterSpecie?;okio.ByteString){}[0]
 
@@ -6064,8 +6750,10 @@ final class at.released.igdbclient.model/EntityTypeResult : com.squareup.wire/Me
 }
 
 final class at.released.igdbclient.model/Event : com.squareup.wire/Message<at.released.igdbclient.model/Event, kotlin/Nothing> { // at.released.igdbclient.model/Event|null[0]
-    constructor <init>(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/EventLogo? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/EventNetwork> = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...) // at.released.igdbclient.model/Event.<init>|<init>(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;at.released.igdbclient.model.EventLogo?;com.squareup.wire.Instant?;kotlin.String;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.EventNetwork>;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+    constructor <init>(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/EventLogo? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/EventNetwork> = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., at.released.igdbclient.model/AwardCeremony? = ..., okio/ByteString = ...) // at.released.igdbclient.model/Event.<init>|<init>(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;at.released.igdbclient.model.EventLogo?;com.squareup.wire.Instant?;kotlin.String;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.EventNetwork>;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;at.released.igdbclient.model.AwardCeremony?;okio.ByteString){}[0]
 
+    final val award_ceremony // at.released.igdbclient.model/Event.award_ceremony|{}award_ceremony[0]
+        final fun <get-award_ceremony>(): at.released.igdbclient.model/AwardCeremony? // at.released.igdbclient.model/Event.award_ceremony.<get-award_ceremony>|<get-award_ceremony>(){}[0]
     final val checksum // at.released.igdbclient.model/Event.checksum|{}checksum[0]
         final fun <get-checksum>(): kotlin/String // at.released.igdbclient.model/Event.checksum.<get-checksum>|<get-checksum>(){}[0]
     final val created_at // at.released.igdbclient.model/Event.created_at|{}created_at[0]
@@ -6097,7 +6785,7 @@ final class at.released.igdbclient.model/Event : com.squareup.wire/Message<at.re
     final val videos // at.released.igdbclient.model/Event.videos|{}videos[0]
         final fun <get-videos>(): kotlin.collections/List<at.released.igdbclient.model/GameVideo> // at.released.igdbclient.model/Event.videos.<get-videos>|<get-videos>(){}[0]
 
-    final fun copy(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/EventLogo? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/EventNetwork> = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., okio/ByteString = ...): at.released.igdbclient.model/Event // at.released.igdbclient.model/Event.copy|copy(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;at.released.igdbclient.model.EventLogo?;com.squareup.wire.Instant?;kotlin.String;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.EventNetwork>;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;okio.ByteString){}[0]
+    final fun copy(kotlin/Long = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., at.released.igdbclient.model/EventLogo? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/EventNetwork> = ..., com.squareup.wire/Instant? = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., at.released.igdbclient.model/AwardCeremony? = ..., okio/ByteString = ...): at.released.igdbclient.model/Event // at.released.igdbclient.model/Event.copy|copy(kotlin.Long;kotlin.String;kotlin.String;kotlin.String;at.released.igdbclient.model.EventLogo?;com.squareup.wire.Instant?;kotlin.String;com.squareup.wire.Instant?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.EventNetwork>;com.squareup.wire.Instant?;com.squareup.wire.Instant?;kotlin.String;at.released.igdbclient.model.AwardCeremony?;okio.ByteString){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/Event.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // at.released.igdbclient.model/Event.hashCode|hashCode(){}[0]
     final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/Event.newBuilder|newBuilder(){}[0]
@@ -6438,7 +7126,7 @@ final class at.released.igdbclient.model/FranchiseResult : com.squareup.wire/Mes
 }
 
 final class at.released.igdbclient.model/Game : com.squareup.wire/Message<at.released.igdbclient.model/Game, kotlin/Nothing> { // at.released.igdbclient.model/Game|null[0]
-    constructor <init>(kotlin/Long = ..., kotlin.collections/List<at.released.igdbclient.model/AgeRating> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/AlternativeName> = ..., kotlin.collections/List<at.released.igdbclient.model/Artwork> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameCategoryEnum = ..., at.released.igdbclient.model/Collection? = ..., at.released.igdbclient.model/Cover? = ..., com.squareup.wire/Instant? = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/ExternalGame> = ..., com.squareup.wire/Instant? = ..., kotlin/Int = ..., at.released.igdbclient.model/Franchise? = ..., kotlin.collections/List<at.released.igdbclient.model/Franchise> = ..., kotlin.collections/List<at.released.igdbclient.model/GameEngine> = ..., kotlin.collections/List<at.released.igdbclient.model/GameMode> = ..., kotlin.collections/List<at.released.igdbclient.model/Genre> = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/InvolvedCompany> = ..., kotlin.collections/List<at.released.igdbclient.model/Keyword> = ..., kotlin.collections/List<at.released.igdbclient.model/MultiplayerMode> = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin.collections/List<at.released.igdbclient.model/Platform> = ..., kotlin.collections/List<at.released.igdbclient.model/PlayerPerspective> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/ReleaseDate> = ..., kotlin.collections/List<at.released.igdbclient.model/Screenshot> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameStatusEnum = ..., kotlin/String = ..., kotlin/String = ..., kotlin.collections/List<kotlin/Int> = ..., kotlin.collections/List<at.released.igdbclient.model/Theme> = ..., kotlin/Double = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/Website> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/LanguageSupport> = ..., kotlin.collections/List<at.released.igdbclient.model/GameLocalization> = ..., kotlin.collections/List<at.released.igdbclient.model/Collection> = ..., at.released.igdbclient.model/GameStatus? = ..., at.released.igdbclient.model/GameType? = ..., kotlin.collections/List<at.released.igdbclient.model/Executable> = ..., okio/ByteString = ...) // at.released.igdbclient.model/Game.<init>|<init>(kotlin.Long;kotlin.collections.List<at.released.igdbclient.model.AgeRating>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.AlternativeName>;kotlin.collections.List<at.released.igdbclient.model.Artwork>;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameCategoryEnum;at.released.igdbclient.model.Collection?;at.released.igdbclient.model.Cover?;com.squareup.wire.Instant?;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.ExternalGame>;com.squareup.wire.Instant?;kotlin.Int;at.released.igdbclient.model.Franchise?;kotlin.collections.List<at.released.igdbclient.model.Franchise>;kotlin.collections.List<at.released.igdbclient.model.GameEngine>;kotlin.collections.List<at.released.igdbclient.model.GameMode>;kotlin.collections.List<at.released.igdbclient.model.Genre>;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.InvolvedCompany>;kotlin.collections.List<at.released.igdbclient.model.Keyword>;kotlin.collections.List<at.released.igdbclient.model.MultiplayerMode>;kotlin.String;at.released.igdbclient.model.Game?;kotlin.collections.List<at.released.igdbclient.model.Platform>;kotlin.collections.List<at.released.igdbclient.model.PlayerPerspective>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.ReleaseDate>;kotlin.collections.List<at.released.igdbclient.model.Screenshot>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameStatusEnum;kotlin.String;kotlin.String;kotlin.collections.List<kotlin.Int>;kotlin.collections.List<at.released.igdbclient.model.Theme>;kotlin.Double;kotlin.Int;com.squareup.wire.Instant?;kotlin.String;at.released.igdbclient.model.Game?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.Website>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.LanguageSupport>;kotlin.collections.List<at.released.igdbclient.model.GameLocalization>;kotlin.collections.List<at.released.igdbclient.model.Collection>;at.released.igdbclient.model.GameStatus?;at.released.igdbclient.model.GameType?;kotlin.collections.List<at.released.igdbclient.model.Executable>;okio.ByteString){}[0]
+    constructor <init>(kotlin/Long = ..., kotlin.collections/List<at.released.igdbclient.model/AgeRating> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/AlternativeName> = ..., kotlin.collections/List<at.released.igdbclient.model/Artwork> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameCategoryEnum = ..., at.released.igdbclient.model/Collection? = ..., at.released.igdbclient.model/Cover? = ..., com.squareup.wire/Instant? = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/ExternalGame> = ..., com.squareup.wire/Instant? = ..., kotlin/Int = ..., at.released.igdbclient.model/Franchise? = ..., kotlin.collections/List<at.released.igdbclient.model/Franchise> = ..., kotlin.collections/List<at.released.igdbclient.model/GameEngine> = ..., kotlin.collections/List<at.released.igdbclient.model/GameMode> = ..., kotlin.collections/List<at.released.igdbclient.model/Genre> = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/InvolvedCompany> = ..., kotlin.collections/List<at.released.igdbclient.model/Keyword> = ..., kotlin.collections/List<at.released.igdbclient.model/MultiplayerMode> = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin.collections/List<at.released.igdbclient.model/Platform> = ..., kotlin.collections/List<at.released.igdbclient.model/PlayerPerspective> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/ReleaseDate> = ..., kotlin.collections/List<at.released.igdbclient.model/Screenshot> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameStatusEnum = ..., kotlin/String = ..., kotlin/String = ..., kotlin.collections/List<kotlin/Int> = ..., kotlin.collections/List<at.released.igdbclient.model/Theme> = ..., kotlin/Double = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/Website> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/LanguageSupport> = ..., kotlin.collections/List<at.released.igdbclient.model/GameLocalization> = ..., kotlin.collections/List<at.released.igdbclient.model/Collection> = ..., at.released.igdbclient.model/GameStatus? = ..., at.released.igdbclient.model/GameType? = ..., kotlin.collections/List<at.released.igdbclient.model/Executable> = ..., kotlin.collections/List<at.released.igdbclient.model/AwardEntry> = ..., okio/ByteString = ...) // at.released.igdbclient.model/Game.<init>|<init>(kotlin.Long;kotlin.collections.List<at.released.igdbclient.model.AgeRating>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.AlternativeName>;kotlin.collections.List<at.released.igdbclient.model.Artwork>;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameCategoryEnum;at.released.igdbclient.model.Collection?;at.released.igdbclient.model.Cover?;com.squareup.wire.Instant?;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.ExternalGame>;com.squareup.wire.Instant?;kotlin.Int;at.released.igdbclient.model.Franchise?;kotlin.collections.List<at.released.igdbclient.model.Franchise>;kotlin.collections.List<at.released.igdbclient.model.GameEngine>;kotlin.collections.List<at.released.igdbclient.model.GameMode>;kotlin.collections.List<at.released.igdbclient.model.Genre>;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.InvolvedCompany>;kotlin.collections.List<at.released.igdbclient.model.Keyword>;kotlin.collections.List<at.released.igdbclient.model.MultiplayerMode>;kotlin.String;at.released.igdbclient.model.Game?;kotlin.collections.List<at.released.igdbclient.model.Platform>;kotlin.collections.List<at.released.igdbclient.model.PlayerPerspective>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.ReleaseDate>;kotlin.collections.List<at.released.igdbclient.model.Screenshot>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameStatusEnum;kotlin.String;kotlin.String;kotlin.collections.List<kotlin.Int>;kotlin.collections.List<at.released.igdbclient.model.Theme>;kotlin.Double;kotlin.Int;com.squareup.wire.Instant?;kotlin.String;at.released.igdbclient.model.Game?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.Website>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.LanguageSupport>;kotlin.collections.List<at.released.igdbclient.model.GameLocalization>;kotlin.collections.List<at.released.igdbclient.model.Collection>;at.released.igdbclient.model.GameStatus?;at.released.igdbclient.model.GameType?;kotlin.collections.List<at.released.igdbclient.model.Executable>;kotlin.collections.List<at.released.igdbclient.model.AwardEntry>;okio.ByteString){}[0]
 
     final val age_ratings // at.released.igdbclient.model/Game.age_ratings|{}age_ratings[0]
         final fun <get-age_ratings>(): kotlin.collections/List<at.released.igdbclient.model/AgeRating> // at.released.igdbclient.model/Game.age_ratings.<get-age_ratings>|<get-age_ratings>(){}[0]
@@ -6450,6 +7138,8 @@ final class at.released.igdbclient.model/Game : com.squareup.wire/Message<at.rel
         final fun <get-alternative_names>(): kotlin.collections/List<at.released.igdbclient.model/AlternativeName> // at.released.igdbclient.model/Game.alternative_names.<get-alternative_names>|<get-alternative_names>(){}[0]
     final val artworks // at.released.igdbclient.model/Game.artworks|{}artworks[0]
         final fun <get-artworks>(): kotlin.collections/List<at.released.igdbclient.model/Artwork> // at.released.igdbclient.model/Game.artworks.<get-artworks>|<get-artworks>(){}[0]
+    final val award_entries // at.released.igdbclient.model/Game.award_entries|{}award_entries[0]
+        final fun <get-award_entries>(): kotlin.collections/List<at.released.igdbclient.model/AwardEntry> // at.released.igdbclient.model/Game.award_entries.<get-award_entries>|<get-award_entries>(){}[0]
     final val bundles // at.released.igdbclient.model/Game.bundles|{}bundles[0]
         final fun <get-bundles>(): kotlin.collections/List<at.released.igdbclient.model/Game> // at.released.igdbclient.model/Game.bundles.<get-bundles>|<get-bundles>(){}[0]
     final val category // at.released.igdbclient.model/Game.category|{}category[0]
@@ -6563,7 +7253,7 @@ final class at.released.igdbclient.model/Game : com.squareup.wire/Message<at.rel
     final val websites // at.released.igdbclient.model/Game.websites|{}websites[0]
         final fun <get-websites>(): kotlin.collections/List<at.released.igdbclient.model/Website> // at.released.igdbclient.model/Game.websites.<get-websites>|<get-websites>(){}[0]
 
-    final fun copy(kotlin/Long = ..., kotlin.collections/List<at.released.igdbclient.model/AgeRating> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/AlternativeName> = ..., kotlin.collections/List<at.released.igdbclient.model/Artwork> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameCategoryEnum = ..., at.released.igdbclient.model/Collection? = ..., at.released.igdbclient.model/Cover? = ..., com.squareup.wire/Instant? = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/ExternalGame> = ..., com.squareup.wire/Instant? = ..., kotlin/Int = ..., at.released.igdbclient.model/Franchise? = ..., kotlin.collections/List<at.released.igdbclient.model/Franchise> = ..., kotlin.collections/List<at.released.igdbclient.model/GameEngine> = ..., kotlin.collections/List<at.released.igdbclient.model/GameMode> = ..., kotlin.collections/List<at.released.igdbclient.model/Genre> = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/InvolvedCompany> = ..., kotlin.collections/List<at.released.igdbclient.model/Keyword> = ..., kotlin.collections/List<at.released.igdbclient.model/MultiplayerMode> = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin.collections/List<at.released.igdbclient.model/Platform> = ..., kotlin.collections/List<at.released.igdbclient.model/PlayerPerspective> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/ReleaseDate> = ..., kotlin.collections/List<at.released.igdbclient.model/Screenshot> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameStatusEnum = ..., kotlin/String = ..., kotlin/String = ..., kotlin.collections/List<kotlin/Int> = ..., kotlin.collections/List<at.released.igdbclient.model/Theme> = ..., kotlin/Double = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/Website> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/LanguageSupport> = ..., kotlin.collections/List<at.released.igdbclient.model/GameLocalization> = ..., kotlin.collections/List<at.released.igdbclient.model/Collection> = ..., at.released.igdbclient.model/GameStatus? = ..., at.released.igdbclient.model/GameType? = ..., kotlin.collections/List<at.released.igdbclient.model/Executable> = ..., okio/ByteString = ...): at.released.igdbclient.model/Game // at.released.igdbclient.model/Game.copy|copy(kotlin.Long;kotlin.collections.List<at.released.igdbclient.model.AgeRating>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.AlternativeName>;kotlin.collections.List<at.released.igdbclient.model.Artwork>;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameCategoryEnum;at.released.igdbclient.model.Collection?;at.released.igdbclient.model.Cover?;com.squareup.wire.Instant?;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.ExternalGame>;com.squareup.wire.Instant?;kotlin.Int;at.released.igdbclient.model.Franchise?;kotlin.collections.List<at.released.igdbclient.model.Franchise>;kotlin.collections.List<at.released.igdbclient.model.GameEngine>;kotlin.collections.List<at.released.igdbclient.model.GameMode>;kotlin.collections.List<at.released.igdbclient.model.Genre>;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.InvolvedCompany>;kotlin.collections.List<at.released.igdbclient.model.Keyword>;kotlin.collections.List<at.released.igdbclient.model.MultiplayerMode>;kotlin.String;at.released.igdbclient.model.Game?;kotlin.collections.List<at.released.igdbclient.model.Platform>;kotlin.collections.List<at.released.igdbclient.model.PlayerPerspective>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.ReleaseDate>;kotlin.collections.List<at.released.igdbclient.model.Screenshot>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameStatusEnum;kotlin.String;kotlin.String;kotlin.collections.List<kotlin.Int>;kotlin.collections.List<at.released.igdbclient.model.Theme>;kotlin.Double;kotlin.Int;com.squareup.wire.Instant?;kotlin.String;at.released.igdbclient.model.Game?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.Website>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.LanguageSupport>;kotlin.collections.List<at.released.igdbclient.model.GameLocalization>;kotlin.collections.List<at.released.igdbclient.model.Collection>;at.released.igdbclient.model.GameStatus?;at.released.igdbclient.model.GameType?;kotlin.collections.List<at.released.igdbclient.model.Executable>;okio.ByteString){}[0]
+    final fun copy(kotlin/Long = ..., kotlin.collections/List<at.released.igdbclient.model/AgeRating> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/AlternativeName> = ..., kotlin.collections/List<at.released.igdbclient.model/Artwork> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameCategoryEnum = ..., at.released.igdbclient.model/Collection? = ..., at.released.igdbclient.model/Cover? = ..., com.squareup.wire/Instant? = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/ExternalGame> = ..., com.squareup.wire/Instant? = ..., kotlin/Int = ..., at.released.igdbclient.model/Franchise? = ..., kotlin.collections/List<at.released.igdbclient.model/Franchise> = ..., kotlin.collections/List<at.released.igdbclient.model/GameEngine> = ..., kotlin.collections/List<at.released.igdbclient.model/GameMode> = ..., kotlin.collections/List<at.released.igdbclient.model/Genre> = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/InvolvedCompany> = ..., kotlin.collections/List<at.released.igdbclient.model/Keyword> = ..., kotlin.collections/List<at.released.igdbclient.model/MultiplayerMode> = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin.collections/List<at.released.igdbclient.model/Platform> = ..., kotlin.collections/List<at.released.igdbclient.model/PlayerPerspective> = ..., kotlin/Double = ..., kotlin/Int = ..., kotlin.collections/List<at.released.igdbclient.model/ReleaseDate> = ..., kotlin.collections/List<at.released.igdbclient.model/Screenshot> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., at.released.igdbclient.model/GameStatusEnum = ..., kotlin/String = ..., kotlin/String = ..., kotlin.collections/List<kotlin/Int> = ..., kotlin.collections/List<at.released.igdbclient.model/Theme> = ..., kotlin/Double = ..., kotlin/Int = ..., com.squareup.wire/Instant? = ..., kotlin/String = ..., at.released.igdbclient.model/Game? = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/GameVideo> = ..., kotlin.collections/List<at.released.igdbclient.model/Website> = ..., kotlin/String = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/Game> = ..., kotlin.collections/List<at.released.igdbclient.model/LanguageSupport> = ..., kotlin.collections/List<at.released.igdbclient.model/GameLocalization> = ..., kotlin.collections/List<at.released.igdbclient.model/Collection> = ..., at.released.igdbclient.model/GameStatus? = ..., at.released.igdbclient.model/GameType? = ..., kotlin.collections/List<at.released.igdbclient.model/Executable> = ..., kotlin.collections/List<at.released.igdbclient.model/AwardEntry> = ..., okio/ByteString = ...): at.released.igdbclient.model/Game // at.released.igdbclient.model/Game.copy|copy(kotlin.Long;kotlin.collections.List<at.released.igdbclient.model.AgeRating>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.AlternativeName>;kotlin.collections.List<at.released.igdbclient.model.Artwork>;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameCategoryEnum;at.released.igdbclient.model.Collection?;at.released.igdbclient.model.Cover?;com.squareup.wire.Instant?;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.ExternalGame>;com.squareup.wire.Instant?;kotlin.Int;at.released.igdbclient.model.Franchise?;kotlin.collections.List<at.released.igdbclient.model.Franchise>;kotlin.collections.List<at.released.igdbclient.model.GameEngine>;kotlin.collections.List<at.released.igdbclient.model.GameMode>;kotlin.collections.List<at.released.igdbclient.model.Genre>;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.InvolvedCompany>;kotlin.collections.List<at.released.igdbclient.model.Keyword>;kotlin.collections.List<at.released.igdbclient.model.MultiplayerMode>;kotlin.String;at.released.igdbclient.model.Game?;kotlin.collections.List<at.released.igdbclient.model.Platform>;kotlin.collections.List<at.released.igdbclient.model.PlayerPerspective>;kotlin.Double;kotlin.Int;kotlin.collections.List<at.released.igdbclient.model.ReleaseDate>;kotlin.collections.List<at.released.igdbclient.model.Screenshot>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;at.released.igdbclient.model.GameStatusEnum;kotlin.String;kotlin.String;kotlin.collections.List<kotlin.Int>;kotlin.collections.List<at.released.igdbclient.model.Theme>;kotlin.Double;kotlin.Int;com.squareup.wire.Instant?;kotlin.String;at.released.igdbclient.model.Game?;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.GameVideo>;kotlin.collections.List<at.released.igdbclient.model.Website>;kotlin.String;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.Game>;kotlin.collections.List<at.released.igdbclient.model.LanguageSupport>;kotlin.collections.List<at.released.igdbclient.model.GameLocalization>;kotlin.collections.List<at.released.igdbclient.model.Collection>;at.released.igdbclient.model.GameStatus?;at.released.igdbclient.model.GameType?;kotlin.collections.List<at.released.igdbclient.model.Executable>;kotlin.collections.List<at.released.igdbclient.model.AwardEntry>;okio.ByteString){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // at.released.igdbclient.model/Game.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // at.released.igdbclient.model/Game.hashCode|hashCode(){}[0]
     final fun newBuilder(): kotlin/Nothing // at.released.igdbclient.model/Game.newBuilder|newBuilder(){}[0]
@@ -9032,6 +9722,20 @@ open class <#A: out kotlin/Any> at.released.igdbclient/IgdbEndpoint { // at.rele
             final fun <get-ARTWORK>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/ArtworkResult> // at.released.igdbclient/IgdbEndpoint.Companion.ARTWORK.<get-ARTWORK>|<get-ARTWORK>(){}[0]
         final val ARTWORK_TYPE // at.released.igdbclient/IgdbEndpoint.Companion.ARTWORK_TYPE|{}ARTWORK_TYPE[0]
             final fun <get-ARTWORK_TYPE>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/ArtworkTypeResult> // at.released.igdbclient/IgdbEndpoint.Companion.ARTWORK_TYPE.<get-ARTWORK_TYPE>|<get-ARTWORK_TYPE>(){}[0]
+        final val AWARD_CATEGORY // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY|{}AWARD_CATEGORY[0]
+            final fun <get-AWARD_CATEGORY>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardCategoryResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY.<get-AWARD_CATEGORY>|<get-AWARD_CATEGORY>(){}[0]
+        final val AWARD_CATEGORY_ICON // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY_ICON|{}AWARD_CATEGORY_ICON[0]
+            final fun <get-AWARD_CATEGORY_ICON>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardCategoryIconResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY_ICON.<get-AWARD_CATEGORY_ICON>|<get-AWARD_CATEGORY_ICON>(){}[0]
+        final val AWARD_CATEGORY_TYPE // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY_TYPE|{}AWARD_CATEGORY_TYPE[0]
+            final fun <get-AWARD_CATEGORY_TYPE>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardCategoryTypeResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY_TYPE.<get-AWARD_CATEGORY_TYPE>|<get-AWARD_CATEGORY_TYPE>(){}[0]
+        final val AWARD_CATEGORY_TYPE_ICON // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY_TYPE_ICON|{}AWARD_CATEGORY_TYPE_ICON[0]
+            final fun <get-AWARD_CATEGORY_TYPE_ICON>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardCategoryTypeIconResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CATEGORY_TYPE_ICON.<get-AWARD_CATEGORY_TYPE_ICON>|<get-AWARD_CATEGORY_TYPE_ICON>(){}[0]
+        final val AWARD_CEREMONY // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CEREMONY|{}AWARD_CEREMONY[0]
+            final fun <get-AWARD_CEREMONY>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardCeremonyResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_CEREMONY.<get-AWARD_CEREMONY>|<get-AWARD_CEREMONY>(){}[0]
+        final val AWARD_ENTRY // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_ENTRY|{}AWARD_ENTRY[0]
+            final fun <get-AWARD_ENTRY>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardEntryResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_ENTRY.<get-AWARD_ENTRY>|<get-AWARD_ENTRY>(){}[0]
+        final val AWARD_SERIES // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_SERIES|{}AWARD_SERIES[0]
+            final fun <get-AWARD_SERIES>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/AwardSeriesResult> // at.released.igdbclient/IgdbEndpoint.Companion.AWARD_SERIES.<get-AWARD_SERIES>|<get-AWARD_SERIES>(){}[0]
         final val CHARACTER // at.released.igdbclient/IgdbEndpoint.Companion.CHARACTER|{}CHARACTER[0]
             final fun <get-CHARACTER>(): at.released.igdbclient/IgdbEndpoint<at.released.igdbclient.model/CharacterResult> // at.released.igdbclient/IgdbEndpoint.Companion.CHARACTER.<get-CHARACTER>|<get-CHARACTER>(){}[0]
         final val CHARACTER_GENDER // at.released.igdbclient/IgdbEndpoint.Companion.CHARACTER_GENDER|{}CHARACTER_GENDER[0]
@@ -9216,6 +9920,20 @@ final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.f
     final fun (at.released.igdbclient.model/Artwork.Companion).<get-field>(): at.released.igdbclient.dsl.field/ArtworkFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.Artwork.Companion(){}[0]
 final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.ArtworkType.Companion{}field[0]
     final fun (at.released.igdbclient.model/ArtworkType.Companion).<get-field>(): at.released.igdbclient.dsl.field/ArtworkTypeFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.ArtworkType.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardCategory.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardCategory.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardCategoryFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardCategory.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardCategoryIcon.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardCategoryIcon.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardCategoryIconFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardCategoryIcon.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardCategoryType.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardCategoryType.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardCategoryTypeFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardCategoryType.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardCategoryTypeIcon.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardCategoryTypeIcon.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardCategoryTypeIconFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardCategoryTypeIcon.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardCeremony.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardCeremony.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardCeremonyFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardCeremony.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardEntry.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardEntry.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardEntryFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardEntry.Companion(){}[0]
+final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.AwardSeries.Companion{}field[0]
+    final fun (at.released.igdbclient.model/AwardSeries.Companion).<get-field>(): at.released.igdbclient.dsl.field/AwardSeriesFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.AwardSeries.Companion(){}[0]
 final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.Character.Companion{}field[0]
     final fun (at.released.igdbclient.model/Character.Companion).<get-field>(): at.released.igdbclient.dsl.field/CharacterFieldDsl // at.released.igdbclient.dsl.field/field.<get-field>|<get-field>@at.released.igdbclient.model.Character.Companion(){}[0]
 final val at.released.igdbclient.dsl.field/field // at.released.igdbclient.dsl.field/field|@at.released.igdbclient.model.CharacterGender.Companion{}field[0]
@@ -9389,6 +10107,13 @@ final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/get
 final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAlternativeNames(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AlternativeNameResult // at.released.igdbclient/getAlternativeNames|getAlternativeNames@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
 final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getArtworkTypes(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/ArtworkTypeResult // at.released.igdbclient/getArtworkTypes|getArtworkTypes@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
 final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getArtworks(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/ArtworkResult // at.released.igdbclient/getArtworks|getArtworks@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardCategories(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardCategoryResult // at.released.igdbclient/getAwardCategories|getAwardCategories@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardCategoryIcons(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardCategoryIconResult // at.released.igdbclient/getAwardCategoryIcons|getAwardCategoryIcons@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardCategoryTypeIcons(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardCategoryTypeIconResult // at.released.igdbclient/getAwardCategoryTypeIcons|getAwardCategoryTypeIcons@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardCategoryTypes(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardCategoryTypeResult // at.released.igdbclient/getAwardCategoryTypes|getAwardCategoryTypes@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardCeremonies(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardCeremonyResult // at.released.igdbclient/getAwardCeremonies|getAwardCeremonies@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardEntries(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardEntryResult // at.released.igdbclient/getAwardEntries|getAwardEntries@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
+final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getAwardSeries(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/AwardSeriesResult // at.released.igdbclient/getAwardSeries|getAwardSeries@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
 final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getCharacterGender(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/CharacterGenderResult // at.released.igdbclient/getCharacterGender|getCharacterGender@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
 final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getCharacterMugShots(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/CharacterMugShotResult // at.released.igdbclient/getCharacterMugShots|getCharacterMugShots@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
 final suspend fun (at.released.igdbclient/IgdbClient).at.released.igdbclient/getCharacterSpecies(kotlin/Function1<at.released.igdbclient.apicalypse/ApicalypseQueryBuilder, kotlin/Unit>): at.released.igdbclient.model/CharacterSpecieResult // at.released.igdbclient/getCharacterSpecies|getCharacterSpecies@at.released.igdbclient.IgdbClient(kotlin.Function1<at.released.igdbclient.apicalypse.ApicalypseQueryBuilder,kotlin.Unit>){}[0]
