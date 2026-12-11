@@ -16,6 +16,13 @@ public final class at/released/igdbclient/IgdbClientKt {
 	public static final fun getAlternativeNames (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public static final fun getArtworkTypes (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public static final fun getArtworks (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardCategories (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardCategoryIcons (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardCategoryTypeIcons (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardCategoryTypes (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardCeremonies (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardEntries (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun getAwardSeries (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public static final fun getCharacterGender (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public static final fun getCharacterMugShots (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public static final fun getCharacterSpecies (Lat/released/igdbclient/IgdbClient;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -124,6 +131,13 @@ public final class at/released/igdbclient/IgdbEndpoint$Companion {
 	public final fun getALTERNATIVE_NAME ()Lat/released/igdbclient/IgdbEndpoint;
 	public final fun getARTWORK ()Lat/released/igdbclient/IgdbEndpoint;
 	public final fun getARTWORK_TYPE ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_CATEGORY ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_CATEGORY_ICON ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_CATEGORY_TYPE ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_CATEGORY_TYPE_ICON ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_CEREMONY ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_ENTRY ()Lat/released/igdbclient/IgdbEndpoint;
+	public final fun getAWARD_SERIES ()Lat/released/igdbclient/IgdbEndpoint;
 	public final fun getCHARACTER ()Lat/released/igdbclient/IgdbEndpoint;
 	public final fun getCHARACTER_GENDER ()Lat/released/igdbclient/IgdbEndpoint;
 	public final fun getCHARACTER_MUG_SHOT ()Lat/released/igdbclient/IgdbEndpoint;
@@ -544,6 +558,118 @@ public final class at/released/igdbclient/dsl/field/ArtworkTypeFieldDslKt {
 	public static final fun getField (Lat/released/igdbclient/model/ArtworkType$Companion;)Lat/released/igdbclient/dsl/field/ArtworkTypeFieldDsl;
 }
 
+public final class at/released/igdbclient/dsl/field/AwardCategoryFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAward_category_icon ()Lat/released/igdbclient/dsl/field/AwardCategoryIconFieldDsl;
+	public final fun getAward_category_type ()Lat/released/igdbclient/dsl/field/AwardCategoryTypeFieldDsl;
+	public final fun getAward_ceremony ()Lat/released/igdbclient/dsl/field/AwardCeremonyFieldDsl;
+	public final fun getAward_entries ()Lat/released/igdbclient/dsl/field/AwardEntryFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getName ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getVoting_type ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardCategory$Companion;)Lat/released/igdbclient/dsl/field/AwardCategoryFieldDsl;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryIconFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAlpha_channel ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getAnimated ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getAward_category ()Lat/released/igdbclient/dsl/field/AwardCategoryFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getHeight ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getImage_id ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUrl ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getWidth ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryIconFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardCategoryIcon$Companion;)Lat/released/igdbclient/dsl/field/AwardCategoryIconFieldDsl;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryTypeFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAward_categories ()Lat/released/igdbclient/dsl/field/AwardCategoryFieldDsl;
+	public final fun getAward_category_type_icon ()Lat/released/igdbclient/dsl/field/AwardCategoryTypeIconFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getDescription ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getName ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getSlug ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryTypeFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardCategoryType$Companion;)Lat/released/igdbclient/dsl/field/AwardCategoryTypeFieldDsl;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryTypeIconFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAlpha_channel ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getAnimated ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getAward_category_type ()Lat/released/igdbclient/dsl/field/AwardCategoryTypeFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getHeight ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getImage_id ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUrl ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getWidth ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCategoryTypeIconFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardCategoryTypeIcon$Companion;)Lat/released/igdbclient/dsl/field/AwardCategoryTypeIconFieldDsl;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCeremonyFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAward_categories ()Lat/released/igdbclient/dsl/field/AwardCategoryFieldDsl;
+	public final fun getAward_series ()Lat/released/igdbclient/dsl/field/AwardSeriesFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getEvent ()Lat/released/igdbclient/dsl/field/EventFieldDsl;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardCeremonyFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardCeremony$Companion;)Lat/released/igdbclient/dsl/field/AwardCeremonyFieldDsl;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardEntryFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAward_category ()Lat/released/igdbclient/dsl/field/AwardCategoryFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getGame ()Lat/released/igdbclient/dsl/field/GameFieldDsl;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getWinner ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardEntryFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardEntry$Companion;)Lat/released/igdbclient/dsl/field/AwardEntryFieldDsl;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardSeriesFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAward_ceremonies ()Lat/released/igdbclient/dsl/field/AwardCeremonyFieldDsl;
+	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getDescription ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getId ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getName ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getSlug ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+	public final fun getUpdated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
+}
+
+public final class at/released/igdbclient/dsl/field/AwardSeriesFieldDslKt {
+	public static final fun getField (Lat/released/igdbclient/model/AwardSeries$Companion;)Lat/released/igdbclient/dsl/field/AwardSeriesFieldDsl;
+}
+
 public final class at/released/igdbclient/dsl/field/CharacterFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
 	public final fun getAkas ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
 	public final fun getCharacter_gender ()Lat/released/igdbclient/dsl/field/CharacterGenderFieldDsl;
@@ -873,6 +999,7 @@ public final class at/released/igdbclient/dsl/field/EntityTypeFieldDslKt {
 }
 
 public final class at/released/igdbclient/dsl/field/EventFieldDsl : at/released/igdbclient/dsl/field/IgdbRequestFieldDsl {
+	public final fun getAward_ceremony ()Lat/released/igdbclient/dsl/field/AwardCeremonyFieldDsl;
 	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
 	public final fun getCreated_at ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
 	public final fun getDescription ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
@@ -1042,6 +1169,7 @@ public final class at/released/igdbclient/dsl/field/GameFieldDsl : at/released/i
 	public final fun getAggregated_rating_count ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
 	public final fun getAlternative_names ()Lat/released/igdbclient/dsl/field/AlternativeNameFieldDsl;
 	public final fun getArtworks ()Lat/released/igdbclient/dsl/field/ArtworkFieldDsl;
+	public final fun getAward_entries ()Lat/released/igdbclient/dsl/field/AwardEntryFieldDsl;
 	public final fun getBundles ()Lat/released/igdbclient/dsl/field/GameFieldDsl;
 	public final fun getCategory ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
 	public final fun getChecksum ()Lat/released/igdbclient/dsl/field/IgdbRequestField;
@@ -2410,6 +2538,346 @@ public final class at/released/igdbclient/model/ArtworkTypeResult : com/squareup
 public final class at/released/igdbclient/model/ArtworkTypeResult$Companion {
 }
 
+public final class at/released/igdbclient/model/AwardCategory : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategory$Companion;
+	public fun <init> ()V
+	public fun <init> (JLat/released/igdbclient/model/AwardCeremony;Lat/released/igdbclient/model/AwardCategoryType;Lat/released/igdbclient/model/AwardCategoryIcon;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (JLat/released/igdbclient/model/AwardCeremony;Lat/released/igdbclient/model/AwardCategoryType;Lat/released/igdbclient/model/AwardCategoryIcon;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLat/released/igdbclient/model/AwardCeremony;Lat/released/igdbclient/model/AwardCategoryType;Lat/released/igdbclient/model/AwardCategoryIcon;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategory;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategory;JLat/released/igdbclient/model/AwardCeremony;Lat/released/igdbclient/model/AwardCategoryType;Lat/released/igdbclient/model/AwardCategoryIcon;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategory;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAward_category_icon ()Lat/released/igdbclient/model/AwardCategoryIcon;
+	public final fun getAward_category_type ()Lat/released/igdbclient/model/AwardCategoryType;
+	public final fun getAward_ceremony ()Lat/released/igdbclient/model/AwardCeremony;
+	public final fun getAward_entries ()Ljava/util/List;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getId ()J
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public final fun getVoting_type ()Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategory$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryIcon : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryIcon$Companion;
+	public fun <init> ()V
+	public fun <init> (JLat/released/igdbclient/model/AwardCategory;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)V
+	public synthetic fun <init> (JLat/released/igdbclient/model/AwardCategory;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLat/released/igdbclient/model/AwardCategory;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryIcon;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryIcon;JLat/released/igdbclient/model/AwardCategory;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryIcon;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAlpha_channel ()Z
+	public final fun getAnimated ()Z
+	public final fun getAward_category ()Lat/released/igdbclient/model/AwardCategory;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getHeight ()I
+	public final fun getId ()J
+	public final fun getImage_id ()Ljava/lang/String;
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun getWidth ()I
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryIcon$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryIconResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryIconResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryIconResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryIconResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryIconResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardcategoryicons ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryIconResult$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardcategories ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryResult$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryType : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryType$Companion;
+	public fun <init> ()V
+	public fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryTypeIcon;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryTypeIcon;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryTypeIcon;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryType;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryType;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/AwardCategoryTypeIcon;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryType;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAward_categories ()Ljava/util/List;
+	public final fun getAward_category_type_icon ()Lat/released/igdbclient/model/AwardCategoryTypeIcon;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()J
+	public final fun getName ()Ljava/lang/String;
+	public final fun getSlug ()Ljava/lang/String;
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryType$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryTypeIcon : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryTypeIcon$Companion;
+	public fun <init> ()V
+	public fun <init> (JLat/released/igdbclient/model/AwardCategoryType;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)V
+	public synthetic fun <init> (JLat/released/igdbclient/model/AwardCategoryType;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLat/released/igdbclient/model/AwardCategoryType;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryTypeIcon;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryTypeIcon;JLat/released/igdbclient/model/AwardCategoryType;ZZILjava/lang/String;Ljava/lang/String;ILjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryTypeIcon;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAlpha_channel ()Z
+	public final fun getAnimated ()Z
+	public final fun getAward_category_type ()Lat/released/igdbclient/model/AwardCategoryType;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getHeight ()I
+	public final fun getId ()J
+	public final fun getImage_id ()Ljava/lang/String;
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun getWidth ()I
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryTypeIcon$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryTypeIconResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryTypeIconResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryTypeIconResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryTypeIconResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryTypeIconResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardcategorytypeicons ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryTypeIconResult$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryTypeResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryTypeResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCategoryTypeResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCategoryTypeResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCategoryTypeResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardcategorytypes ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryTypeResult$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCategoryVotingTypeEnum : java/lang/Enum, com/squareup/wire/WireEnum {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field AWARDCATEGORY_VOTING_TYPE_NULL Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public static final field Companion Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum$Companion;
+	public static final field JURY Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public static final field JURY_AND_PUBLIC Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public static final field PUBLIC Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public static final fun fromValue (I)Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getValue ()I
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+	public static fun values ()[Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+}
+
+public final class at/released/igdbclient/model/AwardCategoryVotingTypeEnum$Companion {
+	public final fun fromValue (I)Lat/released/igdbclient/model/AwardCategoryVotingTypeEnum;
+}
+
+public final class at/released/igdbclient/model/AwardCeremony : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCeremony$Companion;
+	public fun <init> ()V
+	public fun <init> (JLat/released/igdbclient/model/Event;Lat/released/igdbclient/model/AwardSeries;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (JLat/released/igdbclient/model/Event;Lat/released/igdbclient/model/AwardSeries;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLat/released/igdbclient/model/Event;Lat/released/igdbclient/model/AwardSeries;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCeremony;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCeremony;JLat/released/igdbclient/model/Event;Lat/released/igdbclient/model/AwardSeries;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCeremony;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAward_categories ()Ljava/util/List;
+	public final fun getAward_series ()Lat/released/igdbclient/model/AwardSeries;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getEvent ()Lat/released/igdbclient/model/Event;
+	public final fun getId ()J
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCeremony$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardCeremonyResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardCeremonyResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardCeremonyResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardCeremonyResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardCeremonyResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardceremonies ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardCeremonyResult$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardEntry : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardEntry$Companion;
+	public fun <init> ()V
+	public fun <init> (JLat/released/igdbclient/model/AwardCategory;Lat/released/igdbclient/model/Game;ZLjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)V
+	public synthetic fun <init> (JLat/released/igdbclient/model/AwardCategory;Lat/released/igdbclient/model/Game;ZLjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLat/released/igdbclient/model/AwardCategory;Lat/released/igdbclient/model/Game;ZLjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)Lat/released/igdbclient/model/AwardEntry;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardEntry;JLat/released/igdbclient/model/AwardCategory;Lat/released/igdbclient/model/Game;ZLjava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardEntry;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAward_category ()Lat/released/igdbclient/model/AwardCategory;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getGame ()Lat/released/igdbclient/model/Game;
+	public final fun getId ()J
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public final fun getWinner ()Z
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardEntry$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardEntryResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardEntryResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardEntryResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardEntryResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardEntryResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardentries ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardEntryResult$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardSeries : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardSeries$Companion;
+	public fun <init> ()V
+	public fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardSeries;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardSeries;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardSeries;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAward_ceremonies ()Ljava/util/List;
+	public final fun getChecksum ()Ljava/lang/String;
+	public final fun getCreated_at ()Ljava/time/Instant;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()J
+	public final fun getName ()Ljava/lang/String;
+	public final fun getSlug ()Ljava/lang/String;
+	public final fun getUpdated_at ()Ljava/time/Instant;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardSeries$Companion {
+}
+
+public final class at/released/igdbclient/model/AwardSeriesResult : com/squareup/wire/Message {
+	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
+	public static final field Companion Lat/released/igdbclient/model/AwardSeriesResult$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (Ljava/util/List;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/AwardSeriesResult;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/AwardSeriesResult;Ljava/util/List;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/AwardSeriesResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAwardseries ()Ljava/util/List;
+	public fun hashCode ()I
+	public synthetic fun newBuilder ()Lcom/squareup/wire/Message$Builder;
+	public synthetic fun newBuilder ()Ljava/lang/Void;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class at/released/igdbclient/model/AwardSeriesResult$Companion {
+}
+
 public final class at/released/igdbclient/model/Character : com/squareup/wire/Message {
 	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
 	public static final field Companion Lat/released/igdbclient/model/Character$Companion;
@@ -3463,11 +3931,12 @@ public final class at/released/igdbclient/model/Event : com/squareup/wire/Messag
 	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
 	public static final field Companion Lat/released/igdbclient/model/Event$Companion;
 	public fun <init> ()V
-	public fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)V
-	public synthetic fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun copy (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;)Lat/released/igdbclient/model/Event;
-	public static synthetic fun copy$default (Lat/released/igdbclient/model/Event;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/Event;
+	public fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/AwardCeremony;Lokio/ByteString;)V
+	public synthetic fun <init> (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/AwardCeremony;Lokio/ByteString;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/AwardCeremony;Lokio/ByteString;)Lat/released/igdbclient/model/Event;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/Event;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lat/released/igdbclient/model/EventLogo;Ljava/time/Instant;Ljava/lang/String;Ljava/time/Instant;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;Ljava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/AwardCeremony;Lokio/ByteString;ILjava/lang/Object;)Lat/released/igdbclient/model/Event;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAward_ceremony ()Lat/released/igdbclient/model/AwardCeremony;
 	public final fun getChecksum ()Ljava/lang/String;
 	public final fun getCreated_at ()Ljava/time/Instant;
 	public final fun getDescription ()Ljava/lang/String;
@@ -3842,16 +4311,17 @@ public final class at/released/igdbclient/model/Game : com/squareup/wire/Message
 	public static final field ADAPTER Lcom/squareup/wire/ProtoAdapter;
 	public static final field Companion Lat/released/igdbclient/model/Game$Companion;
 	public fun <init> ()V
-	public fun <init> (JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Lokio/ByteString;)V
-	public synthetic fun <init> (JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Lokio/ByteString;IILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun copy (JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/Game;
-	public static synthetic fun copy$default (Lat/released/igdbclient/model/Game;JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Lokio/ByteString;IILjava/lang/Object;)Lat/released/igdbclient/model/Game;
+	public fun <init> (JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Ljava/util/List;Lokio/ByteString;)V
+	public synthetic fun <init> (JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Ljava/util/List;Lokio/ByteString;IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Ljava/util/List;Lokio/ByteString;)Lat/released/igdbclient/model/Game;
+	public static synthetic fun copy$default (Lat/released/igdbclient/model/Game;JLjava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameCategoryEnum;Lat/released/igdbclient/model/Collection;Lat/released/igdbclient/model/Cover;Ljava/time/Instant;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/time/Instant;ILat/released/igdbclient/model/Franchise;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/util/List;Ljava/util/List;DILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lat/released/igdbclient/model/GameStatusEnum;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;DILjava/time/Instant;Ljava/lang/String;Lat/released/igdbclient/model/Game;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lat/released/igdbclient/model/GameStatus;Lat/released/igdbclient/model/GameType;Ljava/util/List;Ljava/util/List;Lokio/ByteString;IILjava/lang/Object;)Lat/released/igdbclient/model/Game;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getAge_ratings ()Ljava/util/List;
 	public final fun getAggregated_rating ()D
 	public final fun getAggregated_rating_count ()I
 	public final fun getAlternative_names ()Ljava/util/List;
 	public final fun getArtworks ()Ljava/util/List;
+	public final fun getAward_entries ()Ljava/util/List;
 	public final fun getBundles ()Ljava/util/List;
 	public final fun getCategory ()Lat/released/igdbclient/model/GameCategoryEnum;
 	public final fun getChecksum ()Ljava/lang/String;
@@ -6498,6 +6968,125 @@ public final class at/released/igdbclient/scheme/field/ArtworkTypeField : java/l
 	public static fun values ()[Lat/released/igdbclient/scheme/field/ArtworkTypeField;
 }
 
+public final class at/released/igdbclient/scheme/field/AwardCategoryField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field AWARD_CATEGORY_ICON Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field AWARD_CATEGORY_TYPE Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field AWARD_CEREMONY Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field AWARD_ENTRIES Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field NAME Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static final field VOTING_TYPE Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardCategoryField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardCategoryField;
+}
+
+public final class at/released/igdbclient/scheme/field/AwardCategoryIconField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field ALPHA_CHANNEL Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field ANIMATED Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field AWARD_CATEGORY Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field HEIGHT Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field IMAGE_ID Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field URL Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static final field WIDTH Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardCategoryIconField;
+}
+
+public final class at/released/igdbclient/scheme/field/AwardCategoryTypeField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field AWARD_CATEGORIES Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field AWARD_CATEGORY_TYPE_ICON Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field DESCRIPTION Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field NAME Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field SLUG Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardCategoryTypeField;
+}
+
+public final class at/released/igdbclient/scheme/field/AwardCategoryTypeIconField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field ALPHA_CHANNEL Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field ANIMATED Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field AWARD_CATEGORY_TYPE Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field HEIGHT Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field IMAGE_ID Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field URL Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static final field WIDTH Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardCategoryTypeIconField;
+}
+
+public final class at/released/igdbclient/scheme/field/AwardCeremonyField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field AWARD_CATEGORIES Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static final field AWARD_SERIES Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static final field EVENT Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardCeremonyField;
+}
+
+public final class at/released/igdbclient/scheme/field/AwardEntryField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field AWARD_CATEGORY Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static final field GAME Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static final field WINNER Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardEntryField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardEntryField;
+}
+
+public final class at/released/igdbclient/scheme/field/AwardSeriesField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field AWARD_CEREMONIES Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field DESCRIPTION Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field ID Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field NAME Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field SLUG Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static final field UPDATED_AT Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun getIgdbName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lat/released/igdbclient/scheme/field/AwardSeriesField;
+	public static fun values ()[Lat/released/igdbclient/scheme/field/AwardSeriesField;
+}
+
 public final class at/released/igdbclient/scheme/field/CharacterField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
 	public static final field AKAS Lat/released/igdbclient/scheme/field/CharacterField;
 	public static final field CHARACTER_GENDER Lat/released/igdbclient/scheme/field/CharacterField;
@@ -6849,6 +7438,7 @@ public final class at/released/igdbclient/scheme/field/EntityTypeField : java/la
 }
 
 public final class at/released/igdbclient/scheme/field/EventField : java/lang/Enum, at/released/igdbclient/scheme/field/IgdbField {
+	public static final field AWARD_CEREMONY Lat/released/igdbclient/scheme/field/EventField;
 	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/EventField;
 	public static final field CREATED_AT Lat/released/igdbclient/scheme/field/EventField;
 	public static final field DESCRIPTION Lat/released/igdbclient/scheme/field/EventField;
@@ -7028,6 +7618,7 @@ public final class at/released/igdbclient/scheme/field/GameField : java/lang/Enu
 	public static final field AGGREGATED_RATING_COUNT Lat/released/igdbclient/scheme/field/GameField;
 	public static final field ALTERNATIVE_NAMES Lat/released/igdbclient/scheme/field/GameField;
 	public static final field ARTWORKS Lat/released/igdbclient/scheme/field/GameField;
+	public static final field AWARD_ENTRIES Lat/released/igdbclient/scheme/field/GameField;
 	public static final field BUNDLES Lat/released/igdbclient/scheme/field/GameField;
 	public static final field CATEGORY Lat/released/igdbclient/scheme/field/GameField;
 	public static final field CHECKSUM Lat/released/igdbclient/scheme/field/GameField;

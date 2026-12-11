@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023-2025, the Igdbclient project authors and contributors. Please see the AUTHORS file
+ * Copyright (c) 2023-2026, the Igdbclient project authors and contributors. Please see the AUTHORS file
  * for details. Use of this source code is governed by the Apache 2.0 license that can be found in the LICENSE file.
  * SPDX-License-Identifier: Apache-2.0
  */
@@ -14,6 +14,8 @@ import at.released.igdbclient.auth.twitch.InMemoryTwitchTokenStorage
 import at.released.igdbclient.auth.twitch.TwitchTokenPayload
 import at.released.igdbclient.dsl.field.field
 import at.released.igdbclient.executeOrThrow
+import at.released.igdbclient.getAwardEntries
+import at.released.igdbclient.getAwardSeries
 import at.released.igdbclient.getCollectionMembershipTypes
 import at.released.igdbclient.getCollectionMemberships
 import at.released.igdbclient.getCollectionRelationTypes
@@ -30,6 +32,8 @@ import at.released.igdbclient.getPopularityTypes
 import at.released.igdbclient.ktor.integration.IgdbKtorLogger
 import at.released.igdbclient.library.test.TestingLoggers
 import at.released.igdbclient.library.test.jupiter.MainCoroutineExtension
+import at.released.igdbclient.model.AwardEntry
+import at.released.igdbclient.model.AwardSeries
 import at.released.igdbclient.model.CollectionMembership
 import at.released.igdbclient.model.CollectionMembershipType
 import at.released.igdbclient.model.CollectionRelation
@@ -55,6 +59,7 @@ import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable
 import org.junit.jupiter.api.extension.RegisterExtension
 import java.util.Properties
+import kotlin.test.assertTrue
 import kotlin.time.Duration.Companion.seconds
 
 @EnabledIfEnvironmentVariable(named = "MANUAL", matches = ".+", disabledReason = "Only for manual execution")
@@ -68,7 +73,7 @@ class RealKtorNetworkTestClient {
     private val ktorHttpClient: HttpClient = HttpClient(Java) {
         install(Logging) {
             logger = IgdbKtorLogger()
-            level = LogLevel.ALL
+            level = LogLevel.INFO
         }
     }
     private val client = IgdbClient(IgdbKtorEngine) {
@@ -162,6 +167,44 @@ class RealKtorNetworkTestClient {
         )
 
         logger.i { "games count: $diabloGamesCount" }
+    }
+
+    /**
+     * Which awards does IGDB track? Get the name of one recurring award series.
+     * Remove `limit(1)` to explore more series.
+     *
+     * Example response (abridged): `AwardSeries{id=1, name=Golden Joystick Awards}`
+     */
+    @Test
+    fun testAwardSeries() = runBlocking {
+        val response = client.getAwardSeries {
+            fields(AwardSeries.field.name)
+            limit(1)
+        }
+        logger.i { "award series: $response" }
+
+        val series = response.awardseries.single()
+        assertTrue(series.name.isNotBlank())
+    }
+
+    /**
+     * Find a game that won an award. Filter entries by `winner = true` and request
+     * `game.name` to get the title in the same query.
+     *
+     * Example response (abridged): `AwardEntry{game=Game{name=Call of Duty 4: Modern Warfare}, winner=true}`
+     */
+    @Test
+    fun testAwardEntries() = runBlocking {
+        val response = client.getAwardEntries {
+            fields(AwardEntry.field.game.name, AwardEntry.field.winner)
+            where("winner = true")
+            limit(1)
+        }
+        logger.i { "award entries: $response" }
+
+        val entry = response.awardentries.single()
+        assertTrue(entry.winner)
+        assertTrue(!entry.game?.name.isNullOrBlank())
     }
 
     @Test

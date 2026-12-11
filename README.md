@@ -137,6 +137,16 @@ val events = client.getEvents {
 logger.i { "events: $events" }
 ```
 
+Fetching the Game of the Year nominees and winner at The Game Awards 2026 (category ID `1`):
+
+```kotlin
+val entries = client.getAwardEntries {
+    fields(AwardEntry.field.game.name, AwardEntry.field.winner)
+    where("award_category = 1")
+}
+logger.i { "Game of the Year: $entries" }
+```
+
 ### Ktor client
 
 Pass `IgdbKtorEngine` as the first argument to `IgdbClient()` when using the Ktor client.\

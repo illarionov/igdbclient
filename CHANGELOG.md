@@ -1,8 +1,32 @@
 # Changelog
 
+## [Unreleased]
+
+#### 🚀 New Feature
+
+- Added IGDB award endpoints to look up nominations and wins by game or ceremony.
+  See [Game Awards Now Live on IGDB](https://medium.com/igdb/game-awards-now-live-on-igdb-a37c151c4b13).
+
+  * [`award_categories`](https://api-docs.igdb.com/#award-category)
+  * [`award_category_icons`](https://api-docs.igdb.com/#award-category-icon)
+  * [`award_category_types`](https://api-docs.igdb.com/#award-category-type)
+  * [`award_category_type_icons`](https://api-docs.igdb.com/#award-category-type-icon)
+  * [`award_ceremonies`](https://api-docs.igdb.com/#award-ceremony)
+  * [`award_entries`](https://api-docs.igdb.com/#award-entry)
+  * [`award_series`](https://api-docs.igdb.com/#award-series)
+- Added `Event.award_ceremony` and `Game.award_entries`.
+
+  This schema update is binary incompatible on the JVM. Recompile code that calls the constructors
+  or `copy` methods of `Event` and `Game`.
+
+#### 🤖 Dependencies
+
+- Updated Ktor to 3.6.2.
+- Updated Gradle to 9.9.4.
+
 ## [0.9.0] — 2026-11-19
 
-#### New Feature
+#### 🚀 New Feature
 
 - Added the `wasmJs` target.
 - Updated the IGDB schema with new fields and added the following endpoints.
@@ -26,7 +50,7 @@
 
 Thanks to [Maicol Battistini (@maicol07)](https://github.com/maicol07) for adding `wasmJs` support and 11 new IGDB endpoints!
 
-#### Dependencies
+#### 🤖 Dependencies
 
 - Kotlin 2.4.21
 - Wire 7.2.2

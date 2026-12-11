@@ -26,6 +26,20 @@ import at.released.igdbclient.model.Artwork
 import at.released.igdbclient.model.ArtworkResult
 import at.released.igdbclient.model.ArtworkType
 import at.released.igdbclient.model.ArtworkTypeResult
+import at.released.igdbclient.model.AwardCategory
+import at.released.igdbclient.model.AwardCategoryIcon
+import at.released.igdbclient.model.AwardCategoryIconResult
+import at.released.igdbclient.model.AwardCategoryResult
+import at.released.igdbclient.model.AwardCategoryType
+import at.released.igdbclient.model.AwardCategoryTypeIcon
+import at.released.igdbclient.model.AwardCategoryTypeIconResult
+import at.released.igdbclient.model.AwardCategoryTypeResult
+import at.released.igdbclient.model.AwardCeremony
+import at.released.igdbclient.model.AwardCeremonyResult
+import at.released.igdbclient.model.AwardEntry
+import at.released.igdbclient.model.AwardEntryResult
+import at.released.igdbclient.model.AwardSeries
+import at.released.igdbclient.model.AwardSeriesResult
 import at.released.igdbclient.model.Character
 import at.released.igdbclient.model.CharacterGender
 import at.released.igdbclient.model.CharacterGenderResult
@@ -281,6 +295,69 @@ public open class IgdbEndpoint<out R : Any>(
             "artwork_types",
             ArtworkTypeResult.ADAPTER::decode,
             ArtworkType.ADAPTER::decode,
+        )
+
+        /**
+         * A category presented at an award ceremony
+         */
+        public val AWARD_CATEGORY: IgdbEndpoint<AwardCategoryResult> = IgdbEndpoint(
+            "award_categories",
+            AwardCategoryResult.ADAPTER::decode,
+            AwardCategory.ADAPTER::decode,
+        )
+
+        /**
+         * A category-specific award icon
+         */
+        public val AWARD_CATEGORY_ICON: IgdbEndpoint<AwardCategoryIconResult> = IgdbEndpoint(
+            "award_category_icons",
+            AwardCategoryIconResult.ADAPTER::decode,
+            AwardCategoryIcon.ADAPTER::decode,
+        )
+
+        /**
+         * A reusable type of video game award category
+         */
+        public val AWARD_CATEGORY_TYPE: IgdbEndpoint<AwardCategoryTypeResult> = IgdbEndpoint(
+            "award_category_types",
+            AwardCategoryTypeResult.ADAPTER::decode,
+            AwardCategoryType.ADAPTER::decode,
+        )
+
+        /**
+         * The default icon for an award category type
+         */
+        public val AWARD_CATEGORY_TYPE_ICON: IgdbEndpoint<AwardCategoryTypeIconResult> = IgdbEndpoint(
+            "award_category_type_icons",
+            AwardCategoryTypeIconResult.ADAPTER::decode,
+            AwardCategoryTypeIcon.ADAPTER::decode,
+        )
+
+        /**
+         * An award ceremony held as part of an event
+         */
+        public val AWARD_CEREMONY: IgdbEndpoint<AwardCeremonyResult> = IgdbEndpoint(
+            "award_ceremonies",
+            AwardCeremonyResult.ADAPTER::decode,
+            AwardCeremony.ADAPTER::decode,
+        )
+
+        /**
+         * A game nominated in an award category
+         */
+        public val AWARD_ENTRY: IgdbEndpoint<AwardEntryResult> = IgdbEndpoint(
+            "award_entries",
+            AwardEntryResult.ADAPTER::decode,
+            AwardEntry.ADAPTER::decode,
+        )
+
+        /**
+         * A recurring series of video game award ceremonies
+         */
+        public val AWARD_SERIES: IgdbEndpoint<AwardSeriesResult> = IgdbEndpoint(
+            "award_series",
+            AwardSeriesResult.ADAPTER::decode,
+            AwardSeries.ADAPTER::decode,
         )
 
         /**

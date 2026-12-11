@@ -1,0 +1,7 @@
+# Copy this file to test_token.properties and set MANUAL=1 to run the network tests.
+# Register an app at https://dev.twitch.tv/console/apps and generate a client secret.
+# Use the client credentials flow at https://api-docs.igdb.com/#authentication
+# and paste the returned access_token below without the Bearer prefix.
+client_id=YOUR_CLIENT_ID
+client_secret=YOUR_CLIENT_SECRET
+token=YOUR_ACCESS_TOKEN
