@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023-2025, the Igdbclient project authors and contributors. Please see the AUTHORS file
+ * Copyright (c) 2023-2026, the Igdbclient project authors and contributors. Please see the AUTHORS file
  * for details. Use of this source code is governed by the Apache 2.0 license that can be found in the LICENSE file.
  * SPDX-License-Identifier: Apache-2.0
  */
@@ -29,7 +29,7 @@ public class MainCoroutineExtension : BeforeEachCallback, AfterEachCallback {
     public lateinit var dispatcher: TestDispatcher
         private set
 
-    override fun beforeEach(context: ExtensionContext?) {
+    override fun beforeEach(context: ExtensionContext) {
         scheduler = TestCoroutineScheduler()
         dispatcher = StandardTestDispatcher(
             scheduler = scheduler,
@@ -39,7 +39,7 @@ public class MainCoroutineExtension : BeforeEachCallback, AfterEachCallback {
         Dispatchers.setMain(dispatcher)
     }
 
-    override fun afterEach(context: ExtensionContext?) {
+    override fun afterEach(context: ExtensionContext) {
         Dispatchers.resetMain()
     }
 
