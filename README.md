@@ -127,7 +127,9 @@ val games = response[1].results as List<Game>?
 
 See https://api-docs.igdb.com/#multi-query for additional info.
 
-Requesting gaming events:
+### Other useful queries
+
+Fetching details for up to 10 gaming events:
 
 ```kotlin
 val events = client.getEvents {
@@ -145,6 +147,49 @@ val entries = client.getAwardEntries {
     where("award_category = 1")
 }
 logger.i { "Game of the Year: $entries" }
+```
+
+Finding five past covers of *Marvel Rivals* (image type `9`):
+
+```kotlin
+val covers = client.getCovers {
+    fields(Cover.field.image_id, Cover.field.image_type.name)
+    where("game = 294041 & image_type = 9")
+    limit(5)
+}
+logger.i { "historical covers: $covers" }
+```
+
+Comparing current and historical logos for *League of Legends*:
+
+```kotlin
+val logos = client.getLogos {
+    fields(Logo.field.image_id, Logo.field.image_type.name)
+    where("game = 115")
+}
+logger.i { "game logos: $logos" }
+```
+
+Looking up the Windows and Linux executables for *Garden of the Atom* on Steam:
+
+```kotlin
+val executables = Game.field.executables
+val games = client.getGames {
+    fields(Game.field.name, executables.name, executables.store, executables.platform.name)
+    where("id = 384819")
+}
+logger.i { "game executables: $games" }
+```
+
+Looking up Valve's employee count range and company type history:
+
+```kotlin
+val history = Company.field.company_type_histories
+val companies = client.getCompanies {
+    fields(Company.field.name, Company.field.company_size.name, history.company_type.name)
+    where("id = 56")
+}
+logger.i { "company profile: $companies" }
 ```
 
 ### Ktor client
