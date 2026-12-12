@@ -21,14 +21,18 @@ import at.released.igdbclient.getCollectionMemberships
 import at.released.igdbclient.getCollectionRelationTypes
 import at.released.igdbclient.getCollectionRelations
 import at.released.igdbclient.getCollectionTypes
+import at.released.igdbclient.getCompanies
+import at.released.igdbclient.getCovers
 import at.released.igdbclient.getEventLogos
 import at.released.igdbclient.getEventNetworks
 import at.released.igdbclient.getEvents
 import at.released.igdbclient.getGameTimeToBeat
 import at.released.igdbclient.getGames
+import at.released.igdbclient.getLogos
 import at.released.igdbclient.getNetworkTypes
 import at.released.igdbclient.getPopularityPrimitives
 import at.released.igdbclient.getPopularityTypes
+import at.released.igdbclient.getReports
 import at.released.igdbclient.ktor.integration.IgdbKtorLogger
 import at.released.igdbclient.library.test.TestingLoggers
 import at.released.igdbclient.library.test.jupiter.MainCoroutineExtension
@@ -38,16 +42,27 @@ import at.released.igdbclient.model.CollectionMembership
 import at.released.igdbclient.model.CollectionMembershipType
 import at.released.igdbclient.model.CollectionRelation
 import at.released.igdbclient.model.CollectionType
+import at.released.igdbclient.model.Company
+import at.released.igdbclient.model.Cover
 import at.released.igdbclient.model.Event
 import at.released.igdbclient.model.EventLogo
 import at.released.igdbclient.model.EventNetwork
 import at.released.igdbclient.model.Game
+import at.released.igdbclient.model.Logo
 import at.released.igdbclient.model.NetworkType
 import at.released.igdbclient.model.PopularityPrimitive
 import at.released.igdbclient.model.PopularityType
+import at.released.igdbclient.model.Report
 import at.released.igdbclient.multiquery
 import at.released.igdbclient.scheme.field.PopularityPrimitiveField
+import io.kotest.inspectors.forAtLeastOne
+import io.kotest.matchers.booleans.shouldBeTrue
+import io.kotest.matchers.collections.shouldBeSingle
 import io.kotest.matchers.collections.shouldHaveSize
+import io.kotest.matchers.ints.shouldBePositive
+import io.kotest.matchers.nulls.shouldNotBeNull
+import io.kotest.matchers.shouldBe
+import io.kotest.matchers.string.shouldNotBeBlank
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.java.Java
 import io.ktor.client.plugins.logging.LogLevel
@@ -59,7 +74,6 @@ import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable
 import org.junit.jupiter.api.extension.RegisterExtension
 import java.util.Properties
-import kotlin.test.assertTrue
 import kotlin.time.Duration.Companion.seconds
 
 @EnabledIfEnvironmentVariable(named = "MANUAL", matches = ".+", disabledReason = "Only for manual execution")
@@ -176,15 +190,15 @@ class RealKtorNetworkTestClient {
      * Example response (abridged): `AwardSeries{id=1, name=Golden Joystick Awards}`
      */
     @Test
-    fun testAwardSeries() = runBlocking {
+    fun testAwardSeries() = runBlocking<Unit> {
         val response = client.getAwardSeries {
             fields(AwardSeries.field.name)
             limit(1)
         }
         logger.i { "award series: $response" }
 
-        val series = response.awardseries.single()
-        assertTrue(series.name.isNotBlank())
+        val series = response.awardseries.shouldBeSingle()
+        series.name.shouldNotBeBlank()
     }
 
     /**
@@ -194,7 +208,7 @@ class RealKtorNetworkTestClient {
      * Example response (abridged): `AwardEntry{game=Game{name=Call of Duty 4: Modern Warfare}, winner=true}`
      */
     @Test
-    fun testAwardEntries() = runBlocking {
+    fun testAwardEntries() = runBlocking<Unit> {
         val response = client.getAwardEntries {
             fields(AwardEntry.field.game.name, AwardEntry.field.winner)
             where("winner = true")
@@ -202,9 +216,9 @@ class RealKtorNetworkTestClient {
         }
         logger.i { "award entries: $response" }
 
-        val entry = response.awardentries.single()
-        assertTrue(entry.winner)
-        assertTrue(!entry.game?.name.isNullOrBlank())
+        val entry = response.awardentries.shouldBeSingle()
+        entry.winner.shouldBeTrue()
+        entry.game.shouldNotBeNull().name.shouldNotBeBlank()
     }
 
     @Test
@@ -234,6 +248,106 @@ class RealKtorNetworkTestClient {
         logger.i { "event network types : $eventNetworksTypes" }
 
         Unit
+    }
+
+    /**
+     * Find earlier covers of Marvel Rivals. Image type 9 selects historical covers.
+     *
+     * Example response (abridged): `Cover{image_id=ar57p1, image_type=ImageType{name=Historical cover}}`
+     */
+    @Test
+    fun testHistoricalCovers() = runBlocking<Unit> {
+        val covers = client.getCovers {
+            fields(Cover.field.image_id, Cover.field.image_type.name)
+            where("game = 294041 & image_type = 9")
+            limit(5)
+        }
+        logger.i { "historical covers: $covers" }
+
+        covers.covers.forAtLeastOne { cover ->
+            cover.image_id.shouldNotBeBlank()
+            cover.image_type?.name shouldBe "Historical cover"
+        }
+    }
+
+    /**
+     * Compare the current and historical League of Legends logos by requesting each logo's image type.
+     *
+     * Example response (abridged): `Logo{image_id=ar638c, image_type=ImageType{name=Historical logo}}`
+     */
+    @Test
+    fun testGameLogos() = runBlocking<Unit> {
+        val logos = client.getLogos {
+            fields(Logo.field.image_id, Logo.field.image_type.name)
+            where("game = 115")
+        }
+        logger.i { "game logos: $logos" }
+
+        logos.logos.forAtLeastOne { logo ->
+            logo.image_id.shouldNotBeBlank()
+            logo.image_type.shouldNotBeNull().name.shouldNotBeBlank()
+        }
+    }
+
+    /**
+     * Find the Steam executable names for Garden of the Atom on Windows and Linux.
+     *
+     * Example response (abridged): `Executable{name=Garden of the Atom.x86_64, platform=Platform{name=Linux}}`
+     */
+    @Test
+    fun testGameExecutables() = runBlocking<Unit> {
+        val executables = Game.field.executables
+        val games = client.getGames {
+            fields(Game.field.name, executables.name, executables.store, executables.platform.name)
+            where("id = 384819")
+        }
+        logger.i { "game executables: $games" }
+
+        val game = games.games.shouldBeSingle()
+        game.executables.forAtLeastOne { file ->
+            file.name.shouldNotBeBlank()
+            file.platform.shouldNotBeNull().name.shouldNotBeBlank()
+        }
+    }
+
+    /**
+     * Look up Valve's employee count range and the company types recorded in its history.
+     *
+     * Example response (abridged): `Company{name=Valve, company_size=CompanySize{name=201-500 employees}}`
+     */
+    @Test
+    fun testCompanyProfile() = runBlocking<Unit> {
+        val history = Company.field.company_type_histories
+        val companies = client.getCompanies {
+            fields(Company.field.name, Company.field.company_size.name, history.company_type.name)
+            where("id = 56")
+        }
+        logger.i { "company profile: $companies" }
+
+        val company = companies.companies.shouldBeSingle()
+        company.company_size.shouldNotBeNull().name.shouldNotBeBlank()
+        company.company_type_histories.forAtLeastOne { record ->
+            record.company_type.shouldNotBeNull().name.shouldNotBeBlank()
+        }
+    }
+
+    /**
+     * Find the replacement ID for a duplicate game. Entity type 1 restricts reports to games.
+     *
+     * Example response (abridged): `Report{target_item_id=147505, report_type=ReportType{name=Duplicate}}`
+     */
+    @Test
+    fun testDuplicateGameReport() = runBlocking<Unit> {
+        val reports = client.getReports {
+            fields(Report.field.report_type.name, Report.field.target_item_id)
+            where("entity_type = 1 & source_item_id = 63983")
+        }
+        logger.i { "game reports: $reports" }
+
+        reports.reports.forAtLeastOne { report ->
+            report.report_type?.name shouldBe "Duplicate"
+            report.target_item_id.shouldBePositive()
+        }
     }
 
     @Test

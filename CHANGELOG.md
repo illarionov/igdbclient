@@ -29,7 +29,13 @@
 #### 🚀 New Feature
 
 - Added the `wasmJs` target.
-- Updated the IGDB schema with new fields and added the following endpoints.
+- Added `image_type` to distinguish [cover, logo and artwork variants](https://medium.com/igdb/every-cover-tells-a-story-expanded-cover-logo-data-on-igdb-830a0faa9841).
+  Use it in place of the deprecated `Artwork.artwork_type`.
+- Added `Game.executables` to look up executable files by store and platform.
+  IGDB announced [Steam and Linux compatibility ratings](https://medium.com/igdb/see-how-your-games-run-on-steam-deck-steam-machine-and-linux-dd263eba5e6e)
+  for a future API update.
+- Added `Company.company_size` and `Company.company_type_histories`.
+- Added the following IGDB endpoints.
   * [`age_rating_content_description_types`](https://api-docs.igdb.com/#age-rating-content-description-type)
   * [`artwork_types`](https://api-docs.igdb.com/#artwork-type)
   * [`company_sizes`](https://api-docs.igdb.com/#company-size)
