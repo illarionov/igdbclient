@@ -1,6 +1,13 @@
 # Changelog
 
-## [Unreleased]
+## [0.10.0] — 2026-12-12
+
+#### ⚠️ Breaking Changes
+
+- Raised the Kotlin language and API versions from 2.0 to 2.2.
+- Dropped the `macosX64` target.
+- The new award fields break JVM binary compatibility. Recompile code that calls the constructors
+  or `copy` methods of `Event` and `Game`.
 
 #### 🚀 New Feature
 
@@ -16,13 +23,13 @@
   * [`award_series`](https://api-docs.igdb.com/#award-series)
 - Added `Event.award_ceremony` and `Game.award_entries`.
 
-  This schema update is binary incompatible on the JVM. Recompile code that calls the constructors
-  or `copy` methods of `Event` and `Game`.
-
 #### 🤖 Dependencies
 
-- Updated Ktor to 3.6.2.
-- Updated Gradle to 9.9.4.
+- Kotlin 2.5.0.
+- Ktor 3.6.2.
+- Gradle 9.9.4.
+- AGP 9.5.3.
+- Updated other internal dependencies
 
 ## [0.9.0] — 2026-11-19
 

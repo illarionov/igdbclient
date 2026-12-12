@@ -29,7 +29,7 @@ Dependency when using *Кtor* client (supported on all targets):
 
 ```kotlin
 dependencies {
-    implementation("at.released.igdbclient:igdbclient-ktor:0.9.0")
+    implementation("at.released.igdbclient:igdbclient-ktor:0.10.0")
 }
 ```
 
@@ -38,7 +38,7 @@ In Kotlin Multiplatform projects, this dependency can be added to the *commonMai
 ```kotlin
 commonMain {
     dependencies {
-        implementation("at.released.igdbclient:igdbclient-ktor:0.9.0")
+        implementation("at.released.igdbclient:igdbclient-ktor:0.10.0")
     }
 }
 ```
@@ -47,7 +47,7 @@ Dependency when using *Okhttp* (JVM and Android):
 
 ```kotlin
 dependencies {
-    implementation("at.released.igdbclient:igdbclient-okhttp:0.9.0")
+    implementation("at.released.igdbclient:igdbclient-okhttp:0.10.0")
 }
 ```
 
